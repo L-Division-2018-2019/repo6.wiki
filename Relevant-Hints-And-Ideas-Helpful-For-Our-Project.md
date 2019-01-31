@@ -2,6 +2,7 @@ After observing in and around our society or society or surroundings, the follow
 
 **1. High intensity lasers:**
 In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are the fundamental part for our model. Lasers having output power of 100W to 1000W are used for fabric and wood cutting. As our model is based on paper cutting. Lasers having 1000mW are fine. This is because paper melts easily at lower temperature as compared to fiber or wood.
+![Fig.12 Gears](![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F1498%2F2894%2Fproducts%2Fhigh-intensity-green-laser-pointer-14.jpg%3Fv%3D1506446682&imgrefurl=https%3A%2F%2Fwww.bewild.com%2Fproducts%2Fhigh-intensity-green-laser-pointer&docid=CiRxY7k7YciitM&tbnid=QhApmtsRZMXVXM%3A&vet=10ahUKEwj8q5Wdq5fgAhWYSH0KHbg2DNgQMwhBKAYwBg..i&w=944&h=516&bih=722&biw=1536&q=high%20intensity%20lasers&ved=0ahUKEwj8q5Wdq5fgAhWYSH0KHbg2DNgQMwhBKAYwBg&iact=mrc&uact=8))
 
 
 
