@@ -8,7 +8,9 @@ In laser cutting machines, when the material to be cut is exposed to a laser of 
 
 ### **2.Outer Frame:**
 
-For every building built a stronger foundation is essential. In our model the outer frame plays the same role as foundation is for a building. The frame in our model houses the laser, upper shaft which holds the laser. The material of the frame must be steel or aluminum for they provide better support. 
+For every building built a stronger foundation is essential. In our model the outer frame plays the same role as foundation is for a building. The frame in our model houses the laser, upper shaft which holds the laser. The material of the frame must be steel or aluminum for they provide better support.
+
+ ![Fig 12. Outer Frame](https://i.ebayimg.com/images/g/6YgAAOSw5cNYkO5-/s-l225.jpg)
 
 ### **3.Gears**
 
