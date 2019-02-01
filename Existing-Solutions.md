@@ -1,5 +1,5 @@
-#**EXISTING SOLUTIONS*
- Die Punching, Creasing and Embossing Machine
+
+ **Die Punching, Creasing and Embossing Machine**
 
 
 Designed for Die-Cutting, Scoring/Creasing and Embossing on wide range f materials e.g. Card board, Corrugated Board and paper.
@@ -35,7 +35,7 @@ Should be affordable
 
 
 
-Laser Engraving and Cutting Machine
+**Laser Engraving and Cutting Machine**
 
 
 
