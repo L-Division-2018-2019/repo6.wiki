@@ -1,6 +1,8 @@
 
  **Die Punching, Creasing and Embossing Machine**
 
+![](http://www.fivestarmachines.com/products/666799_b.jpg)
+
 
 Designed for Die-Cutting, Scoring/Creasing and Embossing on wide range f materials e.g. Card board, Corrugated Board and paper.
 Precision in Cutting/Depth adjustments reduce make ready time. Ideally suited for short and long rungs. Other salient features are:
