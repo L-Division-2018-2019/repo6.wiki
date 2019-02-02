@@ -7,7 +7,7 @@ The direct solution to the problem is that we are designing an efficient laser c
 
 Laser cutting is a thermal separation process. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials involves a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam is directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high-quality surface finish.[17]
 
-![](] http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/)
+![](] ![](] http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/.jpg)/)
 
 ### How it Works:
 
