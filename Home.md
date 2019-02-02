@@ -24,10 +24,10 @@
 
 
 
-**1.Need statement: “Paper cutting and punching machine”**
+**1. Need statement: “Paper cutting and punching machine”**
 
-**2.Team:Batch no.L-6**
+**2. Team:Batch no.L-6**
 
-**3.Clients:KLE TECH**
+**3. Clients:KLE TECH**
 
-**4.User:Public**
+**4. User:Public**
