@@ -19,7 +19,7 @@
 
 
 ### UNDER THE GUIDANCE OF:
-**Prof.KAUSHIK M**
+**Prof. KAUSHIK M**
 
 
 
