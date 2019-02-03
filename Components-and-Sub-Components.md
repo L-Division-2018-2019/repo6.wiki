@@ -9,9 +9,8 @@ Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes
 ### 1.	DC Motors:
 
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
-![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
-
-Fig.4 DC Motor[4] 
+<p align="center"><img src="https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg">
+<p align="center">Fig.4 DC Motor[4] 
 
 ![](https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg)                                                                      
 Fig.5 Working of a DC Motor[5]
@@ -51,9 +50,11 @@ Fig.8 Lasers [8]
 
 
 
-5.All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.
+5.All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.<br>
 
-                                          Table 1 Information Collected by various sources
+## Table 1 Information Collected by various sources
+
+
 Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 -|-|-|-|
  ||Electronics Me-chanical | |
