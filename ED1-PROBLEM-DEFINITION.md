@@ -1,9 +1,9 @@
 ## **Case Study**
 1.Need Statement:**"Paper Cutting and Punching Machine"**
 
-2.Designers:**Samarth M Mummigatti,Saumya Tiwari,Ruturaj Satish Chitragar,Saloni Shah**
+2.Designers:**Samarth M Mummigatti, Saumya Tiwari, Ruturaj Satish Chitragar, Saloni Shah**
 
-3.Clients: **prof Kaushik M**
+3.Clients: **prof. Kaushik M**
 
 4.Users:**Public**
 
