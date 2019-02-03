@@ -54,7 +54,7 @@ Fig.8 Lasers [8]
 
 Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 -|-|-|-|
- |Electronics Me-chanical| | |
+ ||Electronics Me-chanical | |
 1|Arduino   Stepper Motor|Arduino is a micro-controller based pro-totyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output.|https://www.electronicshub.org/arduino-relay-control/
 2|CNC |CNC are pro-grammed by a cnc programmer, who uses a machining print to determine X,Y, and Z, coordi-nates. While machining, feed is given to the axis by computer numerical control, which drives the components.|http://www.answers.com/Q/Working_principle_of_CNC_machine
 3|USB cabels|Uni-versal serial bus which forms a con-nection inter-face be-tween the com-puter and the elec-tronic devices.|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
