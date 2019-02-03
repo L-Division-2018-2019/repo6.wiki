@@ -37,13 +37,13 @@ Following was the information obtained through basic research an customer intera
 
 **1.1 List of design objectives**
 
-a.Machine should be made safe(low power laser,         ).
+a. The machine should be made safe(low power laser,).
 
-b.Machine should be affordable(less initial cost,low maintenance). 
+b. The machine should be affordable(less initial cost, low maintenance). 
 
-c.Machine should be user friendly(easy to use,easy to carry).
+c. The machine should be user-friendly (easy to use, easy to carry).
 
-d.Machine should work properly without any obstruction(smooth and efficient working). 
+d. The machine should work properly without any obstruction(smooth and efficient working). 
 
 
 **1.2 Prioritize the identified design objectives**
@@ -57,20 +57,20 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Efficiency|       0    |       0          |   ****     |        0        |    0     |
 |User friendly|    0   |        0         |      1         |    ****      |     1    |
 
-Goals can be ranked in order of decreasing value of importance and hence it is safety,cost efficient and user friendly.
+Goals can be ranked in order of decreasing value of importance and hence it is safety, cost-efficient, and user-friendly.
 
-Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem statement is formulated as follows.
+Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
-**Problem Definition 1:** **"Design a Paper Cutting and Punching Machine which should be safe,affordable,efficient,shock-proof,noiseless and user friendly."**
+**Problem Definition 1:** **"Design a Paper Cutting and Punching Machine which should be safe, affordable, efficient,shock-proof, noiseless and user-friendly."**
 
 
 **1.3 Identify constraints**
 
-1.Cost of the machine should not exceed Rs 4000/-(Based on our prototype).
+1. Cost of the machine should not exceed Rs 4000/-(Based on our prototype).
 
-2.Machine should not exceed 5kgs(According to our prototype).
+2. The machine should not exceed 5kgs(According to our prototype).
 
-3.Size of the machine should not exceed 58cmx40cmx14cm(Based on our prototype).
+3. Size of the machine should not exceed 58cmx40cmx14cm(Based on our prototype).
 
 **Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe,affordable,efficient,shock-proof,noiseless and user friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed   kgs.Size of the machine should not exceed."**
 
