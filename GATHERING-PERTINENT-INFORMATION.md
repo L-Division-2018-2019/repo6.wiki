@@ -32,7 +32,7 @@ Some salient features are:
 
 4. It has an electromagnetic clutch & brake system which reduces  the possibility of time lag or overlap between driving and breaking.[1]
 
-5. Electrically synchronized guards for maximum operator safety.For additional protection, drive gear, motor and fly wheel are equipped with cover.
+5. Electrically synchronized guards for maximum operator safety.For additional protection, drive gear, motor and fly wheel are equipped with cover.[1]
 
 
 ## **Laser Engraving and Cutting Machine**
@@ -64,24 +64,33 @@ Features:
 
 We referred to the following portals and explored some interesting DIY projects which cover all the aspects of mechanical and electronic components of our project.
 
-•	https://www.youtube.com/watch?v=-JBIMSJ--v8    (homemade paper cutting machine)
+•	https://www.youtube.com/watch?v=-JBIMSJ--v8   
+   (This video describes a homemade paper cutting machine)
 
-•	https://www.instructables.com/id/Make-Your-Own-High-Quality-CO2-Lasercutter-With-To/   (CO2 Laser Cutter)
+•	https://www.instructables.com/id/Make-Your-Own-High-Quality-CO2-Lasercutter-With-To/   
+   (This link demonstrate a CO2 Laser Cutter)
 
-•	http://endurancerobots.com/en/lasers/diy-mini-diode-laser-engraving-cutting-machine/   (Laser Engraving and Cutting Machine)
+•	http://endurancerobots.com/en/lasers/diy-mini-diode-laser-engraving-cutting-machine/  
+ (This link helped us to know the working of a Laser Engraving and Cutting Machine)
 
-•	https://all3dp.com/1/best-home-desktop-laser-cutter-engraver-aio-machine/     (All-in-One 3D printer and cutting machine)
+•	https://all3dp.com/1/best-home-desktop-laser-cutter-engraver-aio-machine/   
+ (This link is about All-in-One 3D printer and cutting machine)
 
-•	https://maker.pro/arduino/projects/chalkaat-diy-laser-cutter  (wood engraving)
+•	https://maker.pro/arduino/projects/chalkaat-diy-laser-cutter 
+  (This link provided us the information about the working of arduino)
 
 
-•	https://www.instructables.com/id/DIY-5500mW-Laser-Engraver-Cutter/   (list of parts and assembling video)
+•	https://www.instructables.com/id/DIY-5500mW-Laser-Engraver-Cutter/  
+  (This link gave us information regarding the list of parts and assembling of our project)
 
-•	https://www.troteclaser.com/en/applications/paper/   (CO2 Laser Cutter)
+•	https://youtu.be/omHxdeenTso
+  (This video describes the working principle of the gear which will also be the part of our project)
 
-•	https://makezine.com/2015/12/02/a-guide-to-buying-your-first-laser-cutter/  (comparison in features based on prices)
+•	https://makezine.com/2015/12/02/a-guide-to-buying-your-first-laser-cutter/
+  (This link gives a comparison in features based on prices of different machines available in the market)
 
-•	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html  (laser cutting machine working model)
+•	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html  
+  (This link describes laser cutting machine working model)
 
 
 
