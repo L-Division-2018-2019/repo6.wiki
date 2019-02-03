@@ -11,10 +11,10 @@
 
 |Questions such as               |   This question helps the designer to |
 |---------------------------------|---------------------------------------|
-|1.Should the machine work automatically  or any man power is needed? |                                                                                             |
-|2.What kind of paper the machine  should cut and punch?  |                         |                     
- |3.How friendly is the machine?     |  **Client Problems**             |                                                               
-|4.How much can you afford?         |                                      |
+|1. Should the machine work automatically or any manpower is needed? |                                                                                             |
+|2. What kind of paper the machine should cut and punch?  |                         |                     
+ |3. How friendly is the machine?     |  **Client Problems**             |                                                               
+|4. How much can you afford?         |                                      |
 |5.Do you need a machine which is portable?|
 |1.What should be the maximum power consumption?|                                |                                          
 |2.What should be the maximum cutting length and width?|     **Identify Constraints**      |
