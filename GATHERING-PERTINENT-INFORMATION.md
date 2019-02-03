@@ -72,12 +72,12 @@ We referred to the following portals and explored some interesting DIY projects 
 
 •	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html/
 
-      ## **Components and Sub-components:**
+## **Components and Sub-components:**
 
 Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes, nuts and bolts.
 
-      ## ** Working principle of components and Sub-components:**
-## 	
+### Working principle of components and Sub-components:
+	
 ### 1.	DC Motors:
 
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
@@ -187,24 +187,23 @@ Fig.14 Gears[14]
  
 There are five different type based on different types of cutting.
  
-### -Stealth dicing of silicon wafers 
+### Stealth dicing of silicon wafers 
 It utilizes a pulsed Nd:YAG laser which has a wavelength of 1064nm which in turn is well adapted in electronic band gap of silicon. It used in preparing semiconductor devices from silicon wafers. 
 
 
-###Melt and blow 
+### Melt and blow 
 
 It is also called fusion cutting that uses high pressure gas to blow molten material away from cutting spot which in turn greatly decrease the power requirement. This process of cutting requires first the metal to the melting point and then a gas jet blows the molten material away. It is generally used in metal cutting. 
 
 
- ###Reactive cutting 
+### Reactive cutting
 
 Termed as burning stabilized laser gas cutting or flame cutting. Reactive cutting is like oxygen torch cutting with laser beam as the ignition source. This is mostly used for cutting carbon steel with thickness over 1mm. it can cut very thick steel plates. 
 
 
-###Industrial laser cutting machine 
+### Industrial laser cutting machine
 
 Laser cutting is a technology that uses a laser to cut materials, and is typically used for industrial manufacturing applications, but is also starting to be used by schools, small businesses, and hobbyists. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials would involve a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high quality surface finish. Industrial laser cutters are used to cut flat-sheet material as well as structural and piping materials.
-
 
 ## **Cost estimation for the existing solution**
  
