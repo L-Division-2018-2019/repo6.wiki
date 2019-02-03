@@ -24,13 +24,13 @@ This machine is designed for die-cutting, scoring/creasing and embossing on wide
 
 Some salient features are:
 
-1. Precision in Cutting/Depth adjustments reduces make-ready time.Ideally suited for short and long rungs.
+1. Precision in Cutting/Depth adjustments reduces make-ready time.Ideally suited for short and long rungs.[1]
 
-2. The main gear Shaft and connecting arms are mounted on phosphorus bronze bushes.It has two pairs of reduction Spiral gears being lubricated by Grease/Oil.
+2. The main gear Shaft and connecting arms are mounted on phosphorus bronze bushes.It has two pairs of reduction Spiral gears being lubricated by Grease/Oil.[1]
 
-3. The machine helps in impression adjustment which is independent for each side, set with the help of two eccentric bushes and graduated scales.
+3. The machine helps in impression adjustment which is independent for each side, set with the help of two eccentric bushes and graduated scales.[1]
 
-4. It has an electromagnetic clutch & brake system which reduces  the possibility of time lag or overlap between driving and breaking.
+4. It has an electromagnetic clutch & brake system which reduces  the possibility of time lag or overlap between driving and breaking.[1]
 
 5. Electrically synchronized guards for maximum operator safety.For additional protection, drive gear, motor and fly wheel are equipped with cover.
 
@@ -43,9 +43,9 @@ Some salient features are:
 
 Features:
 
-1. Supports all kinds CAD professional drawing software to avoid the trouble of exchanging graphs.
+1. Supports all kinds CAD professional drawing software to avoid the trouble of exchanging graphs.[2]
 
-2. It has a honey comb table to make sure the working accuracy of thin material.
+2. It has a honey comb table to make sure the working accuracy of thin material.[2]
 
 3. Stable parallel light path makes sure that the working effectiveness will be same on different area of the laser table.[2]
 
