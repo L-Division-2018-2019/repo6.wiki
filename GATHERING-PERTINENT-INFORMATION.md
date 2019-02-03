@@ -155,8 +155,7 @@ A laser paper-cutter machine is somewhat like a smaller version of some of the i
 4. Max engraving area:30*40 cm.
 5. Full aluminium+ Thick acrylic stuff, nice out looking and is more stable.
 6. Full assembled machine, can use directly when received.
-
-           ## **Relevant hints and ideas**
+ ## **Relevant hints and ideas**
 
 After observing in and around our society or society or surroundings, the following are the observations helpful for the project.
 
@@ -192,26 +191,24 @@ There are five different type based on different types of cutting.
 It utilizes a pulsed Nd:YAG laser which has a wavelength of 1064nm which in turn is well adapted in electronic band gap of silicon. It used in preparing semiconductor devices from silicon wafers. 
 
 
-## -Melt and blow 
+###Melt and blow 
 
 It is also called fusion cutting that uses high pressure gas to blow molten material away from cutting spot which in turn greatly decrease the power requirement. This process of cutting requires first the metal to the melting point and then a gas jet blows the molten material away. It is generally used in metal cutting. 
 
 
- ### -Reactive cutting 
+ ###Reactive cutting 
 
 Termed as burning stabilized laser gas cutting or flame cutting. Reactive cutting is like oxygen torch cutting with laser beam as the ignition source. This is mostly used for cutting carbon steel with thickness over 1mm. it can cut very thick steel plates. 
 
 
-### -Industrial laser cutting machine 
+###Industrial laser cutting machine 
 
 Laser cutting is a technology that uses a laser to cut materials, and is typically used for industrial manufacturing applications, but is also starting to be used by schools, small businesses, and hobbyists. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials would involve a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high quality surface finish. Industrial laser cutters are used to cut flat-sheet material as well as structural and piping materials.
 
 
 ## **Cost estimation for the existing solution**
  
-A normal paper cutting machine used for commercial purposes by designers,artists and industries costs from 40,000 and 
- 
-above depending on the weight and other features.[16]
+A normal paper cutting machine used for commercial purposes by designers,artists and industries costs from 40,000 and above depending on the weight and other features.[16]
 
 
 	
