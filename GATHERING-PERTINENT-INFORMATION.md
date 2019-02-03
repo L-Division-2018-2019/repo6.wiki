@@ -39,7 +39,6 @@ Some salient features are:
 
 
 <p align="center"><img src="http://www.transoncnc.com/uploadfile/2018/0126/20180126032011530.jpg">
-
 <p align="center">Fig. 2 Laser engraving and cutting machine[2]
 
 Features:
@@ -53,15 +52,12 @@ Features:
 4. The machine meets the demand of professional requirements of cutting and scanning on large size garment, fabric, leather, furniture, packing, printing, paper and other industries.[2]
 
 <p align="center"><img src="https://4.imimg.com/data4/HG/PN/MY-2458798/automatic-paper-cutting-machine-250x250.png">
-
 <p align="center">Fig. 3 Manual paper cutting machine [3]
 
 <p align="center"><img src="https://image.made-in-china.com/43f34j00CnTtobpcYhkf/Guillotine-Manual-Paper-Cutter-Paper-Cutting-Machine-WD-868A3-.jpg">
-
 <p align="center">Fig. 4 Guillotine paper cutting machine[9]
 
 <p align="center"><img src="https://sc01.alicdn.com/kf/HTB1BtY0xbZnBKNjSZFGq6zt3FXa2/Custom-good-quality-double-hydraulic-series-QZYX1150D.jpg_350x350.jpg">
-
 <p align="center">Fig. 5 Hydraulic paper cutting machine [19]
 
 ## **DIY Projects**
