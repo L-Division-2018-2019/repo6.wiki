@@ -28,6 +28,6 @@
 
 **2. Team:Batch no.L-6**
 
-**3. Client:prof Kaushik M*
+**3. Client:Prof. Kaushik M**
 
 **4. User:Public**
