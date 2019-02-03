@@ -70,15 +70,14 @@ We referred to the following portals and explored some interesting DIY projects 
 
 •	https://makezine.com/2015/12/02/a-guide-to-buying-your-first-laser-cutter/
 
-•	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html
+•	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html/
 
-
-## **Components and Sub-Components**
+      ## **Components and Sub-components:**
 
 Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes, nuts and bolts.
 
-	      ## **Working principles of components**
-
+      ## ** Working principle of components and Sub-components:**
+## 	
 ### 1.	DC Motors:
 
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
@@ -135,6 +134,40 @@ Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 3|USB cabels|Uni-versal serial bus which forms a con-nection inter-face be-tween the com-puter and the elec-tronic devices.|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
 4|Laser|Lasers use thermal separa-tion process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.|http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
 5|Power Cables|Power     cable is based on the mech-anism of bulk transmis-sion of al-ternating and direct current power, es-pecially using high-voltage cable.	|https://www.google.com/urlsa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Electrical_cable&ved=2ahUKEwjBgrGs3I_gAhVVaCsKHasODegQFjAJegQIAx-AB&usg=AOvVaw00kk53MeZJYMZB6Db4QywM
+
+## **Direct solutions for the given Need Statement:**
+
+   The direct solution to the given need statement is that we are designing an efficient laser cutting and punching machine.
+
+### Principle
+
+Laser cutting is a thermal separation process. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials involves a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam is directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high-quality surface finish.[17]
+
+![](https://ae01.alicdn.com/kf/HTB1gYTtaDnI8KJjy0Ffq6AdoVXai/Au3tech-cutting-head-fiber-laser-cutting-head-price-500W-1000W-fiber-laser-parts-fiber-laser-head.jpg)
+### How it Works:
+
+A laser paper-cutter machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment we feature on our site. It features a small, high-powered beam of light that cuts the paper by heating it. It channels  the way in which atoms release photons and send them into a powerful beam. The laser beam is able to cut materials such as paper because it can melt, burn, or vaporize materials away.
+
+### Advantages
+1. Power adjustable by software
+2. Fast exchangeable laser head design 
+3. With limitation & auto middle seeking function
+4. Max engraving area:30*40 cm
+5. Full aluminium+ Thick acrylic stuff, nice out looking & more stable 
+6. Software easy to use, whole life-time free upgrading service.
+7. Double motor design, more swift & accurate.
+8. Engraving item no height limitation, can directly put machine on target item.(For example desk)
+9. Full assembled machine, can use directly when recieved.
+
+
+
+## **Cost estimation for the existing solution**
+ 
+A normal paper cutting machine used for commercial purposes by designers,artists and industries costs from 40,000 and 
+ 
+above depending on the weight and other features.[16]
+
+
 	
 	
 	
