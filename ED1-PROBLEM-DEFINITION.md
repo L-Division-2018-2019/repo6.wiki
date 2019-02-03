@@ -112,7 +112,7 @@ Consider Paper Cutting and Punching Machine example
 
 4.It should **create** various patterns and shapes.
 
-**Revised problem definition 3:** **"Design an efficient and user friendly Paper Cutting and Punching Machine which can perform cutting an punching at the same time and cut the edges of paper without deformations.Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed  .Size of the machine should not exceed ."**
+**Revised problem definition 3:** **"Design an efficient and user friendly Paper Cutting and Punching Machine which can perform cutting and punching at the same time and cut the edges of paper without deformations.Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed  .Size of the machine should not exceed ."**
 
 
 
