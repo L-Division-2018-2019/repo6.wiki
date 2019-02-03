@@ -9,16 +9,22 @@ Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes
 ### 1.	DC Motors:
 
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
+![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+Fig.4 DC Motor[4] 
 
-                Fig.4 DC Motor[4]                                                                       Fig.5 Working of a DC Motor[5]
+![](https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg)                                                                      
+Fig.5 Working of a DC Motor[5]
 
 ### 2.	Gears:
 
 A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. When two gears are connected they rotate in opposite directions. The gear that does the driving is known as the driver and the other is known as driven gear. When connected to a power source it applies torque to the input shaft driving it at a considerable speed. For a single pair of gears, the output shaft rotates at a different speed as that of the input shaft. The torque applied on the output shaft drives the load.
  One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity.
- 
-              Fig.6 Gears [6]                                                                       
-                                                                                 Fig.7 Torque Speed Relation of Gears[7]  
+
+![](https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg)
+Fig 6. Gears[6]
+
+![](https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg)                                                                                  
+Fig.7 Torque Speed Relation of Gears[7]  
                                                                                                     
 
 ### 3.	Lasers:
