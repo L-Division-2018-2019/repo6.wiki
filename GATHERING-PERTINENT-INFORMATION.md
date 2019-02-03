@@ -17,6 +17,8 @@ In order to proceed with our project i.e. 'Paper Cutting and Punching Machine',w
 
 ![](http://www.fivestarmachines.com/products/666799_b.jpg)
 
+Fig. 1 Die punching,creasing and embedding machine[1]
+
 
 This machine is designed for die-cutting, scoring/creasing and embossing on wide range of materials e.g. Card board,Corrugated Board and paper.
 
@@ -38,6 +40,8 @@ Some salient features are:
 
 ![](http://www.transoncnc.com/uploadfile/2018/0126/20180126032011530.jpg)
 
+Fig. 2 Laser engraving and cutting machine[2]
+
 Features:
 
 1.Supports all kinds CAD professional drawing software to avoid the trouble of exchanging graphs.
@@ -47,6 +51,11 @@ Features:
 3.Stable parallel light path makes sure that the working effectiveness will be same on different area of the laser table.[2]
 
 4.The machine meets the demand of professional requirements of cutting and scanning on large size garment, fabric, leather, furniture, packing, printing, paper and other industries.[2]
+
+![](https://4.imimg.com/data4/HG/PN/MY-2458798/automatic-paper-cutting-machine-250x250.png)
+
+Fig. 3 Manual paper cutting machine [3]
+
 
 ## **DIY Projects**
 
