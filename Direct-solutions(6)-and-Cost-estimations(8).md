@@ -7,8 +7,7 @@ The direct solution to the problem is that we are designing an efficient laser c
 
 Laser cutting is a thermal separation process. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials involves a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam is directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high-quality surface finish.[17]
 
-![](] ![](] http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/.jpg)/)
-
+![](https://ae01.alicdn.com/kf/HTB1gYTtaDnI8KJjy0Ffq6AdoVXai/Au3tech-cutting-head-fiber-laser-cutting-head-price-500W-1000W-fiber-laser-parts-fiber-laser-head.jpg)
 ### How it Works:
 
 A laser paper-cutter machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment we feature on our site. It features a small, high-powered beam of light that cuts the paper by heating it. It channels  the way in which atoms release photons and send them into a powerful beam. The laser beam is able to cut materials such as paper because it can melt, burn, or vaporize materials away.
