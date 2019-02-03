@@ -5,7 +5,7 @@
 
 3.Clients: **prof Kaushik M**
 
-4.Users:**Industries And Designers**
+4.Users:**Industries And Shopkeepers**
 
 
 
