@@ -1,11 +1,11 @@
 ## **Case Study**
 1.Need Statement:**"Paper Cutting and Punching Machine"**
 
-2.Designers:
+2.Designers:**Samarth M Mummigatti,Saumya Tiwari,Ruturaj Satish Chitragar,Saloni Shah**
 
-3.Clients:
+3.Clients: **prof Kaushik M,prof Neha P,prof Sushma V,prof Deepa B**
 
-4.Users:
+4.Users: **Kle Tech**
 
 
 
@@ -90,7 +90,7 @@ Based on the information gathered through interaction with client,initial survey
 
 3.Size of the machine should not exceed 
 
-**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe,affordable,efficient,shock-proof,noiseless and user friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed   kgs.Size of the machine should not exceed **
+**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe,affordable,efficient,shock-proof,noiseless and user friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed   kgs.Size of the machine should not exceed."**
 
 **1.4 Establish functions**
 
@@ -104,7 +104,7 @@ A function involves the following two components.
 
 Consider Paper Cutting and Punching Machine example
 
-1.Machine should **perform** **cutting** and ** punching** at the same time.
+1.Machine should **perform** **cutting** and **punching** at the same time.
 
 2.It should **cut** the edges of paper without deformations.
 
