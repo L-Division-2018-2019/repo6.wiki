@@ -72,7 +72,7 @@ Based on the information gathered through interaction with the client, initial s
 
 3. Size of the machine should not exceed 58cmx40cmx14cm(Based on our prototype).
 
-**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe,affordable,efficient,shock-proof,noiseless and user friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed   kgs.Size of the machine should not exceed."**
+**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe, affordable, efficient,shock-proof, noiseless and user-friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed kgs. Size of the machine should not exceed."**
 
 **1.4 Establish functions**
 
@@ -88,13 +88,13 @@ Consider Paper Cutting and Punching Machine example
 
 1.Machine should **perform** **cutting** and **punching** at the same time.
 
-2.It should **cut** the edges of paper without deformations.
+2. It should **cut** the edges of paper without deformations.
 
-3.It should **indicate** the process of completion.
+3. It should **indicate** the process of completion.
 
-4.It should **create** various patterns and shapes.
+4. It should **create** various patterns and shapes.
 
-**Revised problem definition 3:** **"Design an efficient and user friendly Paper Cutting and Punching Machine which can perform cutting and punching at the same time and cut the edges of paper without deformations.Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed 5kgs.Size of the machine should not exceed 58cmx40cmx14cm."**
+**Revised problem definition 3:** **"Design an efficient and user-friendly Paper Cutting and Punching Machine which can perform cutting and punching at the same time and cut the edges of paper without deformations. Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed 5kgs. Size of the machine should not exceed 58cmx40cmx14cm."**
 
 
 
