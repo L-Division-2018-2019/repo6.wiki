@@ -130,19 +130,19 @@ A laser is a device which emits light through optical amplification. Lasers can 
 
 <p align="center">Fig.10 Lasers [8]                                                                                     
 
-5.All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.<br>
+5. All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.<br>
 
  ## Table 1 Information Collected by various sources
 Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 -|-|-|-|
- ||Electronics Me-chanical | |
-1|Arduino   |Arduino is a micro-controller based pro-totyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output.|https://www.electronicshub.org/arduino-relay-control/
-2|CNC |CNC are pro-grammed by a cnc programmer, who uses a machining print to determine X,Y, and Z, coordi-nates. While machining, feed is given to the axis by computer numerical control, which drives the components.|http://www.answers.com/Q/Working_principle_of_CNC_machine
-3|USB cabels|Uni-versal serial bus which forms a con-nection inter-face be-tween the com-puter and the elec-tronic devices.|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
-4|Laser|Lasers use thermal separa-tion process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.|http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
-5|Power Cables|Power     cable is based on the mech-anism of bulk transmis-sion of al-ternating and direct current power, es-pecially using high-voltage cable.	|https://www.google.com/urlsa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Electrical_cable&ved=2ahUKEwjBgrGs3I_gAhVVaCsKHasODegQFjAJegQIAx-AB&usg=AOvVaw00kk53MeZJYMZB6Db4QywM
+ ||Electronics Mechanical | |
+1|Arduino   |Arduino is a micro-controller based prototyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output.|https://www.electronicshub.org/arduino-relay-control/
+2|CNC |CNC is programmed by a CNC programmer, who uses a machining print to determine X, Y, and Z, coordinates. While machining, a feed is given to the axis by computer numerical control, which drives the components.|http://www.answers.com/Q/Working_principle_of_CNC_machine
+3|USB cabels|Uni-versal serial bus which forms a connection interface between the computer and the electronic devices.|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
+4|Laser|Lasers use a thermal separation process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.|http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
+5|Power Cables| Power cable is based on the mechanism of bulk transmission of alternating and direct current power, especially using high-voltage cable.	|https://www.google.com/urlsa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Electrical_cable&ved=2ahUKEwjBgrGs3I_gAhVVaCsKHasODegQFjAJegQIAx-AB&usg=AOvVaw00kk53MeZJYMZB6Db4QywM
 6|Stepper Motor|The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles|https://www.google.co.in/search?source=hp&ei=tAdXXLDRCNu99QPL7pDgDg&q=principle+of+working+of+stepper+motor&btnK=Google+Search&oq=principle+of+working+of+stepper+motor&gs_l=psy-ab.3..0l10.1123.14964..15601...2.0..0.1269.6448.11j5j2j1j2j1j0j2......0....1..gws-wiz.....0..0i131j0i10j0i13.SJeo5IHjVyM
-7|Nuts and Bolts|They are used to connect all the equipments of the machine.|
+7|Nuts and Bolts|They are used to connect all the equipment of the machine.|
 
 ## **Direct solutions for the given Need Statement:**
 
@@ -150,7 +150,7 @@ Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 
 ### Principle
 
-Laser cutting is a thermal separation process. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials involves a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam is directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high-quality surface finish.[17]
+Laser cutting is a thermal separation process. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials involves a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam is directed at the material, which then either melts, burns vaporize away, or is blown away by a jet of gas, leaving an edge with a high-quality surface finish.[17]
 
 <p align="center"><img src="https://ae01.alicdn.com/kf/HTB1gYTtaDnI8KJjy0Ffq6AdoVXai/Au3tech-cutting-head-fiber-laser-cutting-head-price-500W-1000W-fiber-laser-parts-fiber-laser-head.jpg">
 
@@ -158,22 +158,22 @@ Laser cutting is a thermal separation process. Laser cutting works by directing 
 
 ### How it Works:
 
-A laser paper-cutter machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment we feature on our site. It features a small, high-powered beam of light that cuts the paper by heating it. It channels  the way in which atoms release photons and send them into a powerful beam. The laser beam is able to cut materials such as paper because it can melt, burn, or vaporize materials away.
+A laser paper-cutter machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment we feature on our site. It features a small, high-powered beam of light that cuts the paper by heating it. It channels the way in which atoms release photons and send them into a powerful beam. The laser beam is able to cut materials such as paper because it can melt, burn, or vaporize materials away.
 
 ### Advantages of a laser cutting and punching machine over other machines:
 1. Power adjustable by software.
 2. Fast exchangeable laser head design. 
 3. With limitation & auto middle seeking function.
 4. Max engraving area:30*40 cm.
-5. Full aluminium + Thick acrylic stuff, nice out looking and is more stable.
-6. Full assembled machine, can use directly when received.
+5. Full aluminum + Thick acrylic stuff, nice out looking and is more stable.
+6. A fully assembled machine can be used directly when received.
  ## **Relevant hints and ideas**
 
 After observing in and around our society or society or surroundings, the following are the observations helpful for the project.
 
 ### **1. High intensity lasers:**
 
-In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are the fundamental part for our model. Lasers having output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers upto 100gsm.
+In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to an increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are the fundamental part of our model. Lasers having an output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers up to 100gsm.
 
 <p align="center"><img src="https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg">
 
