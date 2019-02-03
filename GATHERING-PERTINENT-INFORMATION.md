@@ -100,10 +100,10 @@ Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
 ![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
-Fig.4 DC Motor[4] 
+Fig.6 DC Motor[4] 
 
 ![](https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg)                                                                      
-Fig.5 Working of a DC Motor[5]
+Fig.7 Working of a DC Motor[5]
 
 ### 2.	Gears:
 
@@ -112,11 +112,11 @@ A gear is a rotating machine which has teeth on its periphery which are used to 
 
 ![](https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg)
 
-Fig 6. Gears[6]
+Fig 8. Gears[6]
 
 
 ![](https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg)                                                                                  
-Fig.7 Torque Speed Relation of Gears[7]  
+Fig.9 Torque Speed Relation of Gears[7]  
                                                                                                     
 
 ### 3.	Lasers:
@@ -125,20 +125,7 @@ Laser is a device which emits light through optical amplification. Lasers can be
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg)
 
-Fig.8 Lasers [8]                                                                                     
-
-
-
-                                                                       
-
-
-
-
-
-
-
-
-
+Fig.10 Lasers [8]                                                                                     
 
 5.All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.
 
@@ -163,7 +150,7 @@ Laser cutting is a thermal separation process. Laser cutting works by directing 
 
 ![](https://ae01.alicdn.com/kf/HTB1gYTtaDnI8KJjy0Ffq6AdoVXai/Au3tech-cutting-head-fiber-laser-cutting-head-price-500W-1000W-fiber-laser-parts-fiber-laser-head.jpg)
 
-Fig. 9Laser head[17]
+Fig. 11 Laser head[17]
 
 ### How it Works:
 
@@ -183,7 +170,9 @@ After observing in and around our society or society or surroundings, the follow
 ### **1. High intensity lasers:**
 
 In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are the fundamental part for our model. Lasers having output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers upto 100gsm.
-![Fig 12. Lasers](https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg)
+!(https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg)
+
+Fig. 12 Lasers[11]
 
 
 ### **2.Outer Frame:**
