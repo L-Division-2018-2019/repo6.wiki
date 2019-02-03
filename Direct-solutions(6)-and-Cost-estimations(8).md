@@ -21,7 +21,7 @@ A laser paper-cutter machine is somewhat like a smaller version of some of the i
 6. Software easy to use, whole life-time free upgrading service.
 7. Double motor design, more swift & accurate.
 8. Engraving item no height limitation, can directly put machine on target item.(For example desk)
-9. Full assembled machine, can use directly when get.
+9. Full assembled machine, can use directly when recieved.
 
 
 
