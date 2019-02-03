@@ -139,6 +139,7 @@ Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 4|Laser|Lasers use thermal separa-tion process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.|http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
 5|Power Cables|Power     cable is based on the mech-anism of bulk transmis-sion of al-ternating and direct current power, es-pecially using high-voltage cable.	|https://www.google.com/urlsa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Electrical_cable&ved=2ahUKEwjBgrGs3I_gAhVVaCsKHasODegQFjAJegQIAx-AB&usg=AOvVaw00kk53MeZJYMZB6Db4QywM
 6|Stepper Motor|The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles|https://www.google.co.in/search?source=hp&ei=tAdXXLDRCNu99QPL7pDgDg&q=principle+of+working+of+stepper+motor&btnK=Google+Search&oq=principle+of+working+of+stepper+motor&gs_l=psy-ab.3..0l10.1123.14964..15601...2.0..0.1269.6448.11j5j2j1j2j1j0j2......0....1..gws-wiz.....0..0i131j0i10j0i13.SJeo5IHjVyM
+7|Nuts and Bolts|They are used to connect all the equipments of the machine.|
 
 ## **Direct solutions for the given Need Statement:**
 
