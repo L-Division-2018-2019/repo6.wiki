@@ -221,7 +221,7 @@ Laser cutting is a technology that uses a laser to cut materials, and is typical
  
 A normal paper cutting machine used for commercial purposes by designers,artists and industries costs from 40,000 and above depending on the weight and other features.[16]
 
-REFERENCES:
+## References:
 
 [1] https://printpackipama.com/p763
 
