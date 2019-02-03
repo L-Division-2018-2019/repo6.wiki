@@ -10,6 +10,7 @@ Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes
 
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
 ![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+
 Fig.4 DC Motor[4] 
 
 ![](https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg)                                                                      
@@ -21,7 +22,9 @@ A gear is a rotating machine which has teeth on its periphery which are used to 
  One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity.
 
 ![](https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg)
+
 Fig 6. Gears[6]
+
 
 ![](https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg)                                                                                  
 Fig.7 Torque Speed Relation of Gears[7]  
