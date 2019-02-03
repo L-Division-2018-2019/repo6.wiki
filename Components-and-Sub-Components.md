@@ -53,8 +53,7 @@ Fig.8 Lasers [8]
 
 5.All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.
 
-                                                              ### Table for information
-
+                                          Table 1 Information Collected by various sources
 Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 -|-|-|-|
  ||Electronics Me-chanical | |
