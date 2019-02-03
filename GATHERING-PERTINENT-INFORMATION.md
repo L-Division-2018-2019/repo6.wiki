@@ -15,22 +15,22 @@ In order to proceed with our project i.e. 'Paper Cutting and Punching Machine', 
 
  ## **Die Punching, Creasing and Embossing Machine**
 
-![](http://www.fivestarmachines.com/products/666799_b.jpg)
+<p align="center"><img src="http://www.fivestarmachines.com/products/666799_b.jpg">
 
-Fig. 1 Die punching,creasing and embedding machine[1]
+<p align="center">Fig. 1 Die punching,creasing and embedding machine[1]
 
 
 This machine is designed for die-cutting, scoring/creasing and embossing on wide range of materials e.g. Card board,Corrugated Board and paper.
 
 Some salient features are:
 
-1.Precision in Cutting/Depth adjustments reduces make-ready time.Ideally suited for short and long rungs.
+1. Precision in Cutting/Depth adjustments reduces make-ready time.Ideally suited for short and long rungs.
 
-2.The main gear Shaft and connecting arms are mounted on phosphorus bronze bushes.It has two pairs of reduction Spiral gears being lubricated by Grease/Oil.
+2. The main gear Shaft and connecting arms are mounted on phosphorus bronze bushes.It has two pairs of reduction Spiral gears being lubricated by Grease/Oil.
 
-3.The machine helps in impression adjustment which is independent for each side, set with the help of two eccentric bushes and graduated scales.
+3. The machine helps in impression adjustment which is independent for each side, set with the help of two eccentric bushes and graduated scales.
 
-4.It has an electromagnetic clutch & brake system which reduces  the possibility of time lag or overlap between driving and breaking.
+4. It has an electromagnetic clutch & brake system which reduces  the possibility of time lag or overlap between driving and breaking.
 
 5. Electrically synchronized guards for maximum operator safety.For additional protection, drive gear, motor and fly wheel are equipped with cover.
 
@@ -38,31 +38,31 @@ Some salient features are:
 ## **Laser Engraving and Cutting Machine**
 
 
-![](http://www.transoncnc.com/uploadfile/2018/0126/20180126032011530.jpg)
+<p align="center"><img src="http://www.transoncnc.com/uploadfile/2018/0126/20180126032011530.jpg">
 
-Fig. 2 Laser engraving and cutting machine[2]
+<p align="center">Fig. 2 Laser engraving and cutting machine[2]
 
 Features:
 
-1.Supports all kinds CAD professional drawing software to avoid the trouble of exchanging graphs.
+1. Supports all kinds CAD professional drawing software to avoid the trouble of exchanging graphs.
 
-2.It has a honey comb table to make sure the working accuracy of thin material.
+2. It has a honey comb table to make sure the working accuracy of thin material.
 
-3.Stable parallel light path makes sure that the working effectiveness will be same on different area of the laser table.[2]
+3. Stable parallel light path makes sure that the working effectiveness will be same on different area of the laser table.[2]
 
-4.The machine meets the demand of professional requirements of cutting and scanning on large size garment, fabric, leather, furniture, packing, printing, paper and other industries.[2]
+4. The machine meets the demand of professional requirements of cutting and scanning on large size garment, fabric, leather, furniture, packing, printing, paper and other industries.[2]
 
-![](https://4.imimg.com/data4/HG/PN/MY-2458798/automatic-paper-cutting-machine-250x250.png)
+<p align="center"><img src="https://4.imimg.com/data4/HG/PN/MY-2458798/automatic-paper-cutting-machine-250x250.png">
 
-Fig. 3 Manual paper cutting machine [3]
+<p align="center">Fig. 3 Manual paper cutting machine [3]
 
-![](https://image.made-in-china.com/43f34j00CnTtobpcYhkf/Guillotine-Manual-Paper-Cutter-Paper-Cutting-Machine-WD-868A3-.jpg)
+<p align="center"><img src="https://image.made-in-china.com/43f34j00CnTtobpcYhkf/Guillotine-Manual-Paper-Cutter-Paper-Cutting-Machine-WD-868A3-.jpg">
 
-Fig. 4 Guillotine paper cutting machine[9]
+<p align="center">Fig. 4 Guillotine paper cutting machine[9]
 
-![](https://sc01.alicdn.com/kf/HTB1BtY0xbZnBKNjSZFGq6zt3FXa2/Custom-good-quality-double-hydraulic-series-QZYX1150D.jpg_350x350.jpg)
+<p align="center"><img src="https://sc01.alicdn.com/kf/HTB1BtY0xbZnBKNjSZFGq6zt3FXa2/Custom-good-quality-double-hydraulic-series-QZYX1150D.jpg_350x350.jpg">
 
-Fig. 5 Hydraulic paper cutting machine [19]
+<p align="center">Fig. 5 Hydraulic paper cutting machine [19]
 
 ## **DIY Projects**
 
@@ -98,34 +98,34 @@ Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes
 ### 1.	DC Motors:
 
 A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a mag-netic field, it experiences a mechanical force”.                                                                        
-![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+<p align="center"><img src="https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg">
 
-Fig.6 DC Motor[4] 
+<p align="center">Fig.6 DC Motor[4] 
 
-![](https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg)                                                                      
-Fig.7 Working of a DC Motor[5]
+<p align="center"><img src="https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg">                                                                     
+<p align="center">Fig.7 Working of a DC Motor[5]
 
 ### 2.	Gears:
 
 A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. When two gears are connected they rotate in opposite directions. The gear that does the driving is known as the driver and the other is known as driven gear. When connected to a power source it applies torque to the input shaft driving it at a considerable speed. For a single pair of gears, the output shaft rotates at a different speed as that of the input shaft. The torque applied on the output shaft drives the load.
  One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity.
 
-![](https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg)
+<p align="center"><img src="https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg">
 
-Fig 8. Gears[6]
+<p align="center">Fig 8. Gears[6]
 
 
-![](https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg)                                                                                  
-Fig.9 Torque Speed Relation of Gears[7]  
+<p align="center"><img src="https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg">                                                                                 
+<p align="center">Fig.9 Torque Speed Relation of Gears[7]  
                                                                                                     
 
 ### 3.	Lasers:
 
 Laser is a device which emits light through optical amplification. Lasers can be divided based on their wavelength, power or intensity. Powerful lasers are hazardous when exposed directly on human skin and eyes. Hence these lasers are used for cutting fibres and metals in industries. Also laser cutting is very accurate and precise. Highly powerful lasers when exposed to materials heat the material quickly and hence the part of the material exposed gets vaporised creating a void. Thus exposing the laser at correct positions, we get desired shapes.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg)
+<p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg">
 
-Fig.10 Lasers [8]                                                                                     
+<p align="center">Fig.10 Lasers [8]                                                                                     
 
 5.All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.
 
@@ -149,9 +149,9 @@ Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 
 Laser cutting is a thermal separation process. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials involves a motion control system to follow a CNC or G-code of the pattern to be cut onto the material. The focused laser beam is directed at the material, which then either melts, burns, vaporizes away, or is blown away by a jet of gas, leaving an edge with a high-quality surface finish.[17]
 
-![](https://ae01.alicdn.com/kf/HTB1gYTtaDnI8KJjy0Ffq6AdoVXai/Au3tech-cutting-head-fiber-laser-cutting-head-price-500W-1000W-fiber-laser-parts-fiber-laser-head.jpg)
+<p align="center"><img src="https://ae01.alicdn.com/kf/HTB1gYTtaDnI8KJjy0Ffq6AdoVXai/Au3tech-cutting-head-fiber-laser-cutting-head-price-500W-1000W-fiber-laser-parts-fiber-laser-head.jpg">
 
-Fig. 11 Laser head[17]
+<p align="center">Fig. 11 Laser head[17]
 
 ### How it Works:
 
@@ -172,17 +172,17 @@ After observing in and around our society or society or surroundings, the follow
 
 In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are the fundamental part for our model. Lasers having output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers upto 100gsm.
 
-![](https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg)
+<p align="center"><img src="https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg">
 
-Fig. 12 Lasers[11]
+<p align="center">Fig. 12 Lasers[11]
 
 
 ### **2.Outer Frame:**
 
 For every building built a stronger foundation is essential. In our model the outer frame plays the same role as foundation is for a building. The frame in our model houses the laser, upper shaft which holds the laser. The material of the frame must be steel or aluminum for they provide better support.
 
-![](  https://cdn.instructables.com/FGG/Q6QO/IPPAN621/FGGQ6QOIPPAN621.LARGE.jpg)
-Fig.13 Outer Frame[12]
+<p align="center"><img src="https://cdn.instructables.com/FGG/Q6QO/IPPAN621/FGGQ6QOIPPAN621.LARGE.jpg">
+<p align="center">Fig.13 Outer Frame[12]
 
 
 
@@ -190,9 +190,9 @@ Fig.13 Outer Frame[12]
 
 A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. Gears when arranged in a correct order based on their diameters produce mechanical advantage, such as higher speed or higher torque. Gears are used in almost every gadgets these days. In our model gears are used for the 2D motion of the upper shaft, so as to move the laser to the desired location.
 
-![](https://gchealthlaw.com/wp-content/uploads/2018/03/Tune-Up-Photo-300x200.jpeg)
+<p align="center"><img src="https://gchealthlaw.com/wp-content/uploads/2018/03/Tune-Up-Photo-300x200.jpeg">
 
-Fig.14 Gears[14]
+<p align="center">Fig.14 Gears[14]
 
 
 ## **Different type based on method of cutting** 
