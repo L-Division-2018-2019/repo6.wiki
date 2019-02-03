@@ -41,23 +41,19 @@ Laser is a device which emits light through optical amplification. Lasers can be
 
                                                               ### Table for information
 
-Sl. No.
+Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
+-|-|-|-|
+ |Electronics Me-chanical| | |
+1|Arduino   Stepper Motor|Arduino is a micro-controller based pro-totyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output.|https://www.electronicshub.org/arduino-relay-control/
+2|CNC |CNC are pro-grammed by a cnc programmer, who uses a machining print to determine X,Y, and Z, coordi-nates. While machining, feed is given to the axis by computer numerical control, which drives the components.|http://www.answers.com/Q/Working_principle_of_CNC_machine
+3|USB cabels|Uni-versal serial bus which forms a con-nection inter-face be-tween the com-puter and the elec-tronic devices.|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
+4|Laser|Lasers use thermal separa-tion process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.|http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
+5|Power Cables|Power     cable is based on the mech-anism of bulk transmis-sion of al-ternating and direct current power, es-pecially using high-voltage cable.	|https://www.google.com/urlsa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Electrical_cable&ved=2ahUKEwjBgrGs3I_gAhVVaCsKHasODegQFjAJegQIAx-AB&usg=AOvVaw00kk53MeZJYMZB6Db4QywM
 	
-Compo-nents or Parts used	
-Mechanism/working Principle Identified	
-Links
 	
-Electronics	
-Me-chanical 		
-1	Arduino                        Stepper   
-                                 Motors                                       	Arduino is a micro-controller based pro-totyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output.	https://www.electronicshub.org/arduino-relay-control/
-2	CNC                        Nuts
-                        Bolts, 
-                   Washers	 CNC are pro-grammed by a cnc programmer, who uses a machining print to determine X,Y, and Z, coordi-nates.
-While machining, feed is given to the axis by computer numerical control, which drives the components.	http://www.answers.com/Q/Working_principle_of_CNC_machine
-3	USB         wheels              
-Ca-bles                                  	Uni-versal serial bus which forms a con-nection inter-face be-tween the com-puter and the elec-tronic devices	https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
-4	Laser            
-Head        clamps                         	Lasers use thermal separa-tion process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.	http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
-5	Power   standoffs                      
-Cable                           	Power     cable is based on the mech-anism of bulk transmis-sion of al-ternating and direct current power, es-pecially using high-voltage cable.	https://www.google.com/url?sa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Electrical_cable&ved=2ahUKEwjBgrGs3I_gAhVVaCsKHasODegQFjAJegQIAx-AB&usg=AOvVaw00kk53MeZJYMZB6Db4QywM
+	
+
+	
+
+
+
