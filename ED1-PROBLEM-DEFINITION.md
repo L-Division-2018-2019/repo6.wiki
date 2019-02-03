@@ -5,53 +5,35 @@
 
 3.Clients: **prof Kaushik M,prof Neha P,prof Sushma V,prof Deepa B**
 
-4.Users: **Kle Tech**
+4.Users:
 
 
 
 |Questions such as               |   This question helps the designer to |
 |---------------------------------|---------------------------------------|
-|1.Should the machine work         |                           |
-automatically  or any man power is
-needed?                                                                   |
-|2.What kind of paper the machine  |                                     |
- should cut and punch?                  |  **Client Problems**             |                                    
-|3.How friendly is the machine?                                    
+|1.Should the machine work automatically  or any man power is needed? |                                                                                             |
+|2.What kind of paper the machine  should cut and punch?  |                         |                     
+ |3.How friendly is the machine?     |  **Client Problems**             |                                                               
 |4.How much can you afford?         |                                      |
-|5.Do you need a machine which  is|
-|portable?                        |  
-|1.What should be the maximum power
-|consumption?                     |                                          |
-|2.What should be the maximum cutting|                                       |
-length and width?                      |       **Identify Constraints**           | 
-|3.What should be the maximum size
-  of the shapes the machine can punch |                                       |
-|in a paper?                         |                                       |   
-|1.How many papers can it cut at  
-a time?                              |        **Establish Functions**                             |
-|2.How many shapes and patterns the 
-|machine can punch?                  |                                       |  
-|3.Can the cutting speed of the machine|
-|be adjusted?                          |                                         |
-
+|5.Do you need a machine which is portable?|
+|1.What should be the maximum power consumption?|                                |                                          
+|2.What should be the maximum cutting length and width?|     **Identify Constraints**      |
+|3.What should be the maximum size of the shapes the machine can punch on a paper?|                 |
+|1.How many papers can it cut at a time?   |                                                 |
+|2.How many shapes and patterns the machine can punch? |        **Establish Functions**                             |
+|3.Can it sense and cut the paper according to the given  measurement?|                                            |
+                                                                          
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
 Following was the information obtained through basic research an customer interaction.
 
 |    Observation and from Lit.Survey       |          Requirements             |
 |------------------------------------------|-----------------------------------|
-|1.Based on the cost of competing machines  |Cost of the machine should lie between|
- in the market.                            |**Rs 3000 to Rs 4000**.                |
-|2.Based on the weight of the machine so    |Weight of the machine should not exceed|
-that it can be easily carried.             |          kgs.                          |
-|3.Competing machines are difficult for women | The machine should be user friendly and easily |                                                                        
-|operators.                                   |operable.|
-|4.Based on the mode of operation of competing|The machine should be completely automatic.|                                            
-|machines,they are completely manual or semi- |                                            |
-|automatic.                                    |                                         |  
-|5.Competing machines are not integrated to perform cutting|The machine should be efficient for|
-|and punching operations.                        |both cutting and punching operations.      |
-
+|1.Based on the cost of competing machines  in the market. |Cost of the machine should lie between **Rs 3000 to Rs 4000**.|
+|2.Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 5kgs.|
+ |3.Competing machines are difficult for women operators. | The machine should be user friendly and easily operable. |                                                                                                        
+|4.Based on the mode of operation of competing machines,they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
+|5.Competing machines are not integrated to perform cutting and punching operations.|The machine should be efficient for both cutting and punching operations.|
 
 **1.1 List of design objectives**
 
@@ -86,9 +68,9 @@ Based on the information gathered through interaction with client,initial survey
 
 1.Cost of the machine should not exceed Rs 4000/-(Based on our prototype).
 
-2.Machine should not exceed     kgs(according to our prototype).
+2.Machine should not exceed 5kgs(According to our prototype).
 
-3.Size of the machine should not exceed 
+3.Size of the machine should not exceed 58cmx40cmx14cm(Based on our prototype).
 
 **Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe,affordable,efficient,shock-proof,noiseless and user friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed   kgs.Size of the machine should not exceed."**
 
@@ -112,7 +94,7 @@ Consider Paper Cutting and Punching Machine example
 
 4.It should **create** various patterns and shapes.
 
-**Revised problem definition 3:** **"Design an efficient and user friendly Paper Cutting and Punching Machine which can perform cutting and punching at the same time and cut the edges of paper without deformations.Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed  .Size of the machine should not exceed ."**
+**Revised problem definition 3:** **"Design an efficient and user friendly Paper Cutting and Punching Machine which can perform cutting and punching at the same time and cut the edges of paper without deformations.Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed 5kgs.Size of the machine should not exceed 58cmx40cmx14cm."**
 
 
 
