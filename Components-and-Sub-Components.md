@@ -12,30 +12,27 @@ A motor is an electrical machine or a device which converts electrical energy to
 <p align="center"><img src="https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg">
 <p align="center">Fig.4 DC Motor[4] 
 
-![](https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg)                                                                      
-Fig.5 Working of a DC Motor[5]
+<p align="center"><img src="https://meee-services.com/wp-content/uploads/2018/03/Parts-of-a-DC-Motor.jpg">                                                                  
+<p align="center">Fig.5 Working of a DC Motor[5]
 
 ### 2.	Gears:
 
 A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. When two gears are connected they rotate in opposite directions. The gear that does the driving is known as the driver and the other is known as driven gear. When connected to a power source it applies torque to the input shaft driving it at a considerable speed. For a single pair of gears, the output shaft rotates at a different speed as that of the input shaft. The torque applied on the output shaft drives the load.
  One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity.
 
-![](https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg)
+<p align="center"><img src="https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg">
+<p align="center">Fig 6. Gears[6]
 
-Fig 6. Gears[6]
 
-
-![](https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg)                                                                                  
-Fig.7 Torque Speed Relation of Gears[7]  
+<p align="center"><img src="https://learnengineering.org/Manual-Transmission/Basic_Principle_Gear_ratio.jpg">                                                                                
+<p align="center">Fig.7 Torque Speed Relation of Gears[7]  
                                                                                                     
 
 ### 3.	Lasers:
 
 Laser is a device which emits light through optical amplification. Lasers can be divided based on their wavelength, power or intensity. Powerful lasers are hazardous when exposed directly on human skin and eyes. Hence these lasers are used for cutting fibres and metals in industries. Also laser cutting is very accurate and precise. Highly powerful lasers when exposed to materials heat the material quickly and hence the part of the material exposed gets vaporised creating a void. Thus exposing the laser at correct positions, we get desired shapes.
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg)
-
-Fig.8 Lasers [8]                                                                                     
+<p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg">
+<p align="center">Fig.8 Lasers [8]                                                                                     
 
 
 
