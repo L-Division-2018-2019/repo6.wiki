@@ -11,8 +11,8 @@
 
 |Questions such as               |   This question helps the designer to |
 |---------------------------------|---------------------------------------|
-|1.Should the machine work completely|                                       |
-automatic or any man power is
+|1.Should the machine work         |                           |
+automatically  or any man power is
 needed?                                                                   |
 |2.What kind of paper the machine  |                                     |
  should cut and punch?                  |  **Client Problems**             |                                    
@@ -27,12 +27,12 @@ length and width?                      |       **Identify Constraints**         
 |3.What should be the maximum size
   of the shapes the machine can punch |                                       |
 |in a paper?                         |                                       |   
-|1.How many papers it can cut at  
+|1.How many papers can it cut at  
 a time?                              |        **Establish Functions**                             |
 |2.How many shapes and patterns the 
 |machine can punch?                  |                                       |  
 |3.Can the cutting speed of the machine|
-|be adjusted?                      |                                         |
+|be adjusted?                          |                                         |
 
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
