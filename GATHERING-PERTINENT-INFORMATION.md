@@ -84,13 +84,16 @@ We referred to the following portals and explored some interesting DIY projects 
   (This link gave us information regarding the list of parts and assembling of our project)
 
 •	https://youtu.be/omHxdeenTso
-  (This video describes the working principle of the gear which will also be the part of our project)
+  
+(This video describes the working principle of the gear which will also be the part of our project)
 
 •	https://makezine.com/2015/12/02/a-guide-to-buying-your-first-laser-cutter/
-  (This link gives a comparison in features based on prices of different machines available in the market)
+ 
+ (This link gives a comparison in features based on prices of different machines available in the market)
 
 •	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html  
-  (This link describes laser cutting machine working model)
+  
+(This link describes laser cutting machine working model)
 
 
 
