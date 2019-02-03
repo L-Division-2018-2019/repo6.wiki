@@ -31,8 +31,13 @@ Fig.7 Torque Speed Relation of Gears[7]
 
 Laser is a device which emits light through optical amplification. Lasers can be divided based on their wavelength, power or intensity. Powerful lasers are hazardous when exposed directly on human skin and eyes. Hence these lasers are used for cutting fibres and metals in industries. Also laser cutting is very accurate and precise. Highly powerful lasers when exposed to materials heat the material quickly and hence the part of the material exposed gets vaporised creating a void. Thus exposing the laser at correct positions, we get desired shapes.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg)
 
-              Fig.8 Gears [8]                                                                                     Fig.9 Gears [9]                                                                       
+Fig.8 Lasers [8]                                                                                     
+
+
+
+                                                                       
 
 
 
