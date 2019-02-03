@@ -10,11 +10,18 @@ In laser cutting machines, when the material to be cut is exposed to a laser of 
 
 For every building built a stronger foundation is essential. In our model the outer frame plays the same role as foundation is for a building. The frame in our model houses the laser, upper shaft which holds the laser. The material of the frame must be steel or aluminum for they provide better support.
 
- ![Fig 12. Outer Frame](https://i.ebayimg.com/images/g/6YgAAOSw5cNYkO5-/s-l225.jpg)
+![](  https://cdn.instructables.com/FGG/Q6QO/IPPAN621/FGGQ6QOIPPAN621.LARGE.jpg)
+Fig.13 Outer Frame[12]
+
+
 
 ### **3.Gears**
 
 A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. Gears when arranged in a correct order based on their diameters produce mechanical advantage, such as higher speed or higher torque. Gears are used in almost every gadgets these days. In our model gears are used for the 2D motion of the upper shaft, so as to move the laser to the desired location.
+
+![](https://gchealthlaw.com/wp-content/uploads/2018/03/Tune-Up-Photo-300x200.jpeg)
+
+Fig.14 Gears[14]
 
 
 ## **Different type based on method of cutting** 
