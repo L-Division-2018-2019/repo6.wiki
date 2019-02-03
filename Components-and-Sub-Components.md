@@ -55,7 +55,7 @@ Laser is a device which emits light through optical amplification. Lasers can be
 Sl. No.|Compo-nents or Parts used|Mechanism/working Principle Identified|Links
 -|-|-|-|
  ||Electronics Me-chanical | |
-1|Arduino   Stepper Motor|Arduino is a micro-controller based pro-totyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output.|https://www.electronicshub.org/arduino-relay-control/
+1|Arduino   Stepper Motor|Arduino is a micro-controller based pro-totyping board. It can read inputs-light on a sensor, a finger on a button and turns it to an output. > > A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps.|https://www.electronicshub.org/arduino-relay-control/
 2|CNC |CNC are pro-grammed by a cnc programmer, who uses a machining print to determine X,Y, and Z, coordi-nates. While machining, feed is given to the axis by computer numerical control, which drives the components.|http://www.answers.com/Q/Working_principle_of_CNC_machine
 3|USB cabels|Uni-versal serial bus which forms a con-nection inter-face be-tween the com-puter and the elec-tronic devices.|https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.lifewire.com/what-is-a-usb-port-818166&ved=2ahUKEwi0ncSq2o_gAhUDaI8KHUwcD2sQFjACegQIDhAO&usg=AOvVaw3Jid-zpOyhuRvU1vyGHe4h
 4|Laser|Lasers use thermal separa-tion process which allows for the joining of low flange widths and the parts can be clamped and welded at the same  time.|http://www.lasag.com/application/laser-cutting/principle-of-laser-cutting/
