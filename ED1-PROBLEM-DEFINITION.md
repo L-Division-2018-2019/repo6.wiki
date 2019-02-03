@@ -3,9 +3,9 @@
 
 2.Designers:**Samarth M Mummigatti,Saumya Tiwari,Ruturaj Satish Chitragar,Saloni Shah**
 
-3.Clients: **prof Kaushik M,prof Neha P,prof Sushma V,prof Deepa B**
+3.Clients: **prof Kaushik M**
 
-4.Users:
+4.Users:**Industries And Designers**
 
 
 
