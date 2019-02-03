@@ -47,9 +47,9 @@ Features:
 
 2. It has a honeycomb table to make sure the working accuracy of this material.[2]
 
-3. Stable parallel light path makes sure that the working effectiveness will be same on different area of the laser table.[2]
+3. The stable parallel light path makes sure that the working efficiency will be same in the different area of the laser table.[2]
 
-4. The machine meets the demand of professional requirements of cutting and scanning on large size garment, fabric, leather, furniture, packing, printing, paper and other industries.[2]
+4. The machine meets the demand of professional requirements of cutting and scanning on large size garment, fabric, leather, furniture, packing, printing, paper, and other industries.[2]
 
 <p align="center"><img src="https://4.imimg.com/data4/HG/PN/MY-2458798/automatic-paper-cutting-machine-250x250.png">
 <p align="center">Fig. 3 Manual paper cutting machine [3]
@@ -77,7 +77,7 @@ We referred to the following portals and explored some interesting DIY projects 
  (This link is about All-in-One 3D printer and cutting machine)
 
 •	https://maker.pro/arduino/projects/chalkaat-diy-laser-cutter 
-  (This link provided us the information about the working of arduino)
+  (This link provided us the information about the working of Arduino)
 
 
 •	https://www.instructables.com/id/DIY-5500mW-Laser-Engraver-Cutter/  
@@ -90,12 +90,12 @@ We referred to the following portals and explored some interesting DIY projects 
  (This link gives a comparison in features based on prices of different machines available in the market)
 
 •	https://www.aliexpress.com/w/wholesale-mini-laser-paper-cutting-machine.html  
-  (This link describes laser cutting machine working model)
+  (This link describes a laser cutting machine working model)
 
 
 ## **Components and Sub-components:**
 
-Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes, nuts and bolts.
+Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes, nuts, and bolts.
 
 ### Working principle of components and Sub-components:
 	
