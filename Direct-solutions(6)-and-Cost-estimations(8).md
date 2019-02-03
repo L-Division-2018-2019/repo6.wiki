@@ -23,6 +23,8 @@ A laser paper-cutter machine is somewhat like a smaller version of some of the i
 8. Engraving item no height limitation, can directly put machine on target item.(For example desk)
 9. Full assembled machine, can use directly when get.
 
+
+
 # 8.COST ESTIMATION FOR THE EXISTING SOLUTION
 
   Arduino-Rs.600,
