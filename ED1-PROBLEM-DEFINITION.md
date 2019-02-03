@@ -15,13 +15,13 @@
 |2. What kind of paper the machine should cut and punch?  |                         |                     
  |3. How friendly is the machine?     |  **Client Problems**             |                                                               
 |4. How much can you afford?         |                                      |
-|5.Do you need a machine which is portable?|
-|1.What should be the maximum power consumption?|                                |                                          
+|5. Do you need a machine which is portable?|
+|1. What should be the maximum power consumption?|                                |                                          
 |2.What should be the maximum cutting length and width?|     **Identify Constraints**      |
-|3.What should be the maximum size of the shapes the machine can punch on a paper?|                 |
-|1.How many papers can it cut at a time?   |                                                 |
-|2.How many shapes and patterns the machine can punch? |        **Establish Functions**                             |
-|3.Can it sense and cut the paper according to the given  measurement?|                                            |
+|3. What should be the maximum size of the shapes the machine can punch on a paper?|                 |
+|1. How many papers can it cut at a time?   |                                                 |
+|2. How many shapes and patterns the machine can punch? |        **Establish Functions**                             |
+|3. Can it sense and cut the paper according to the given measurement?|                                            |
                                                                           
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
@@ -29,10 +29,10 @@ Following was the information obtained through basic research an customer intera
 
 |    Observation and from Lit.Survey       |          Requirements             |
 |------------------------------------------|-----------------------------------|
-|1.Based on the cost of competing machines  in the market. |Cost of the machine should lie between **Rs 3000 to Rs 4000**.|
-|2.Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 5kgs.|
- |3.Competing machines are difficult for women operators. | The machine should be user friendly and easily operable. |                                                                                                        
-|4.Based on the mode of operation of competing machines,they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
+|1.Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 4000**.|
+|2. Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 5kgs.|
+ |3. Competing machines are difficult for women operators. | The machine should be user-friendly and easily operable. |                                                                                                        
+|4. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
 |5.Competing machines are not integrated to perform cutting and punching operations.|The machine should be efficient for both cutting and punching operations.|
 
 **1.1 List of design objectives**
