@@ -10,7 +10,7 @@
 
 ## **Information Which We Searched For Our Course Project**
 
-In order to proceed with our project i.e. 'Paper Cutting and Punching Machine', we collected all the pertinent information for which we searched various sites such as Robokits, Quora, Ask me, Hackaday and Techmezine. We also went through books such as Make:Electronics by Charles Platt(2015), Hacking Electronics by Simon Monk to gather all the necessary knowledge regarding our project. We assembled all the details about existing products which we got through Online stores like Tweaklab, Indiamart and Alibaba. We visited local stores of Hubbali which include Siddhaaroodha electronics and Harsha Complex. We found the design, principle, working, components and sub-components that are completely relevant to our project.
+In order to proceed with our project i.e. 'Paper Cutting and Punching Machine', we collected all the pertinent information for which we searched various sites such as Robokits, Quora, Ask me, Hackaday and Techmezine. We also went through books such as Make: Electronics by Charles Platt(2015), Hacking Electronics by Simon Monk to gather all the necessary knowledge regarding our project. We assembled all the details about existing products which we got through Online stores like Tweaklab, Indiamart, and Alibaba. We visited local stores of Hubbali which include Siddhaaroodha electronics and Harsha Complex. We found the design, principle, working, components, and sub-components that are completely relevant to our project.
 
 
  ## **Die Punching, Creasing and Embossing Machine**
@@ -20,19 +20,19 @@ In order to proceed with our project i.e. 'Paper Cutting and Punching Machine', 
 <p align="center">Fig. 1 Die punching,creasing and embedding machine[1]
 
 
-This machine is designed for die-cutting, scoring/creasing and embossing on wide range of materials e.g. Card board,Corrugated Board and paper.
+This machine is designed for die-cutting, scoring/creasing and embossing on a wide range of materials e.g. Cardboard, Corrugated Board and paper.
 
 Some salient features are:
 
-1. Precision in Cutting/Depth adjustments reduces make-ready time.Ideally suited for short and long rungs.[1]
+1. Precision in Cutting/Depth adjustments reduces make-ready time. Ideally suited for short and long rungs.[1]
 
-2. The main gear Shaft and connecting arms are mounted on phosphorus bronze bushes.It has two pairs of reduction Spiral gears being lubricated by Grease/Oil.[1]
+2. The main gear Shaft and connecting arms are mounted on phosphorus bronze bushes. It has two pairs of reduction Spiral gears being lubricated by Grease/Oil.[1]
 
 3. The machine helps in impression adjustment which is independent for each side, set with the help of two eccentric bushes and graduated scales.[1]
 
-4. It has an electromagnetic clutch & brake system which reduces  the possibility of time lag or overlap between driving and breaking.[1]
+4. It has an electromagnetic clutch & brake system which reduces the possibility of time lag or overlap between driving and breaking.[1]
 
-5. Electrically synchronized guards for maximum operator safety.For additional protection, drive gear, motor and fly wheel are equipped with cover.[1]
+5. Electrically synchronized guards for maximum operator safety. For additional protection, drive gear, motor and flywheel are equipped with a cover.[1]
 
 
 ## **Laser Engraving and Cutting Machine**
@@ -45,7 +45,7 @@ Features:
 
 1. Supports all kinds CAD professional drawing software to avoid the trouble of exchanging graphs.[2]
 
-2. It has a honey comb table to make sure the working accuracy of thin material.[2]
+2. It has a honeycomb table to make sure the working accuracy of this material.[2]
 
 3. Stable parallel light path makes sure that the working effectiveness will be same on different area of the laser table.[2]
 
