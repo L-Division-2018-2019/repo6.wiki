@@ -173,7 +173,7 @@ After observing in and around our society or society or surroundings, the follow
 
 ### **1. High intensity lasers:**
 
-In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to an increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are the fundamental part of our model. Lasers having an output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers up to 100gsm.
+In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to an increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are a fundamental part of our model. Lasers having an output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers up to 100gsm.
 
 <p align="center"><img src="https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg">
 
@@ -182,7 +182,7 @@ In laser cutting machines, when the material to be cut is exposed to a laser of 
 
 ### **2.Outer Frame:**
 
-For every building built a stronger foundation is essential. In our model the outer frame plays the same role as foundation is for a building. The frame in our model houses the laser, upper shaft which holds the laser. The material of the frame must be steel or aluminum for they provide better support.
+For every building built a stronger foundation is essential. In our model, the outer frame plays the same role as the foundation is for a building. The frame in our model houses the laser, upper shaft which holds the laser. The material of the frame must be steel or aluminum for they provide better support.
 
 <p align="center"><img src="https://cdn.instructables.com/FGG/Q6QO/IPPAN621/FGGQ6QOIPPAN621.LARGE.jpg">
 <p align="center">Fig.13 Outer Frame[12]
@@ -191,24 +191,24 @@ For every building built a stronger foundation is essential. In our model the ou
 
 ### **3.Gears**
 
-A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. Gears when arranged in a correct order based on their diameters produce mechanical advantage, such as higher speed or higher torque. Gears are used in almost every gadgets these days. In our model gears are used for the 2D motion of the upper shaft, so as to move the laser to the desired location.
+A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. Gears, when arranged in a correct order based on their diameters, produce a mechanical advantage, such as higher speed or higher torque. Gears are used in almost every gadget these days. In our model gears are used for the 2D motion of the upper shaft, so as to move the laser to the desired location.
 
 <p align="center"><img src="https://gchealthlaw.com/wp-content/uploads/2018/03/Tune-Up-Photo-300x200.jpeg">
 
 <p align="center">Fig.14 Gears[14]
 
 
-## **Different type based on method of cutting** 
+## **Different type based on the method of cutting** 
  
-There are five different type based on different types of cutting.
+There are five different types based on different method of cutting.
  
 ### Stealth dicing of silicon wafers 
-It utilizes a pulsed Nd:YAG laser which has a wavelength of 1064nm which in turn is well adapted in electronic band gap of silicon. It used in preparing semiconductor devices from silicon wafers. 
+It utilizes a pulsed Nd: YAG laser which has a wavelength of 1064nm which in turn is well adapted in the electronic band gap of silicon. It used in preparing semiconductor devices from silicon wafers. 
 
 
 ### Melt and blow 
 
-It is also called fusion cutting that uses high pressure gas to blow molten material away from cutting spot which in turn greatly decrease the power requirement. This process of cutting requires first the metal to the melting point and then a gas jet blows the molten material away. It is generally used in metal cutting. 
+It is also called fusion cutting that uses high-pressure gas to blow molten material away from cutting spot which in turn greatly decrease the power requirement. This process of cutting requires first the metal to the melting point and then a gas jet blows the molten material away. It is generally used in metal cutting. 
 
 
 ### Reactive cutting
