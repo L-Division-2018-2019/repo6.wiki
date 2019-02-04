@@ -37,7 +37,7 @@ Following was the information obtained through basic research an customer intera
 
 **1.1 List of design objectives**
 
-a. The machine should be made safe(low power laser,).
+a. The machine should be made safe(low power laser,tinted glass sheets).
 
 b. The machine should be affordable(less initial cost, low maintenance). 
 
