@@ -72,7 +72,7 @@ Based on the information gathered through interaction with the client, initial s
 
 3. Size of the machine should not exceed 58cmx40cmx14cm(Based on our prototype).
 
-**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe, affordable, efficient,shock-proof, noiseless and user-friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed kgs. Size of the machine should not exceed."**
+**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe, affordable, efficient,shock-proof, noiseless and user-friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed 5kgs. Size of the machine should not exceed."**
 
 **1.4 Establish functions**
 
