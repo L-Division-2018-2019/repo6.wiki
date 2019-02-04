@@ -29,7 +29,7 @@ Following was the information obtained through basic research an customer intera
 
 |    Observation and from Lit.Survey       |          Requirements             |
 |------------------------------------------|-----------------------------------|
-|1.Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 4000**.|
+|1.Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 5000**.|
 |2. Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 5kgs.|
  |3. Competing machines are difficult for women operators. | The machine should be user-friendly and easily operable. |                                                                                                        
 |4. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
