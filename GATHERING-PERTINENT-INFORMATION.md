@@ -206,22 +206,22 @@ A gear is a rotating machine which has teeth on its periphery which are used to 
 There are five different types based on the different methods of cutting.
  
 ### Stealth dicing of silicon wafers 
-It utilizes a pulsed Nd: YAG laser which has a wavelength of 1064nm which in turn is well adapted in the electronic band gap of silicon. It used in preparing semiconductor devices from silicon wafers. 
+It utilizes a pulsed Nd: YAG laser which has a wavelength of 1064nm which in turn is well adapted in the electronic band gap of silicon. It used in preparing semiconductor devices from silicon wafers.[24]
 
 
 ### Melt and blow 
 
-It is also called fusion cutting that uses high-pressure gas to blow molten material away from cutting spot which in turn greatly decrease the power requirement. This process of cutting requires first the metal to the melting point and then a gas jet blows the molten material away. It is generally used in metal cutting. 
+It is also called fusion cutting that uses high-pressure gas to blow molten material away from cutting spot which in turn greatly decrease the power requirement. This process of cutting requires first the metal to the melting point and then a gas jet blows the molten material away. It is generally used in metal cutting.[24] 
 
 
 ### Reactive cutting
 
-Termed as burning stabilized laser gas cutting or flame cutting. Reactive cutting is like oxygen torch cutting with the laser beam as the ignition source. This is mostly used for cutting carbon steel with thickness over 1mm. it can cut very thick steel plates. 
+Termed as burning stabilized laser gas cutting or flame cutting. Reactive cutting is like oxygen torch cutting with the laser beam as the ignition source. This is mostly used for cutting carbon steel with thickness over 1mm. it can cut very thick steel plates.[24]
 
 
 ### Industrial laser cutting machine
 
-Laser cutting is a technology that uses a laser to cut materials, and is typically used for industrial manufacturing applications, but is also starting to be used by schools, small businesses, and hobbyists. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials would involve a motion control system to follow a CNC or G-code of the pattern to be cut into the material. The focused laser beam directed at the material, which then either melts, burns, vaporizes away or is blown away by a jet of gas, leaving an edge with a high-quality surface finish. Industrial laser cutters are used to cut flat-sheet material as well as structural and piping materials.
+Laser cutting is a technology that uses a laser to cut materials, and is typically used for industrial manufacturing applications, but is also starting to be used by schools, small businesses, and hobbyists. Laser cutting works by directing the output of a high-power laser most commonly through optics. The laser optics and CNC (computer numerical control) are used to direct the material or the laser beam generated. A typical commercial laser for cutting materials would involve a motion control system to follow a CNC or G-code of the pattern to be cut into the material. The focused laser beam directed at the material, which then either melts, burns, vaporizes away or is blown away by a jet of gas, leaving an edge with a high-quality surface finish. Industrial laser cutters are used to cut flat-sheet material as well as structural and piping materials.[24]
 
 ## **Cost estimation for the existing solution**
  
@@ -275,6 +275,8 @@ A normal paper cutting machine used for commercial purposes by designers, artist
 [22]https://www.britannica.com/technology/laser
 
 [23]https://www.iop.org/publications/iop/archive/file_52137.pdf
+
+[24]https://www.americanindust.com/laser-cutting/
 
 
 
