@@ -191,7 +191,7 @@ For every building built a stronger foundation is essential. In our model, the o
 
 ### **3.Gears**
 
-A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. Gears, when arranged in a correct order based on their diameters, produce a mechanical advantage, such as higher speed or higher torque. Gears are used in almost every gadget these days. In our model gears are used for the 2D motion of the upper shaft, so as to move the laser to the desired location.
+A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. Gears, when arranged in a correct order based on their diameters, produce a mechanical advantage, such as higher speed or higher torque. Gears are used in almost every gadget these days. In our model gears are used for the 2D motion of the upper shaft, so as to move the laser to the desired location.[21]
 
 <p align="center"><img src="https://gchealthlaw.com/wp-content/uploads/2018/03/Tune-Up-Photo-300x200.jpeg">
 
