@@ -112,7 +112,7 @@ A motor is an electrical machine or a device which converts electrical energy to
 ### 2.	Gears:
 
 A gear is a rotating machine which has teeth on its periphery which are used to lock itself to other gears to transmit torque. When two gears are connected they rotate in opposite directions. The gear that does the driving is known as the driver and the other is known as driven gear. When connected to a power source it applies torque to the input shaft driving it at a considerable speed. For a single pair of gears, the output shaft rotates at a different speed as that of the input shaft. The torque applied to the output shaft drives the load.
- One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity.
+ One essential for the proper meshing of the gears is that the size of the teeth on the pinion should be the same as the size of the teeth on the wheel. Pitch circles contact one another at the pitch point and the pinion's pitch line velocity must be identical to the wheel’s pitch line velocity.[21]
 
 <p align="center"><img src="https://3.imimg.com/data3/XQ/DC/MY-5373055/mechanical-gears-500x500.jpg">
 <p align="center">Fig 8. Gears[6]
@@ -266,6 +266,8 @@ A normal paper cutting machine used for commercial purposes by designers, artist
 [19]https://www.google.com/search?biw=1536&bih=722&tbm=isch&sa=1&ei=lwZXXMOsOYfgvATIh6roBw&q=hydraulic+paper+cutting+machine+manual&oq=hydraulic+paper+cutting+machine+manual&gs_l=img.3...121303.124404..125026...0.0..0.202.1033.5j4j1......1....1..gws-wiz-img.......0i8i7i30.MN5zOlqxqjA#imgrc=E6fPS2af3glleM
 
 [20]https://www.magneticinnovations.com/dc-motor-how-it-works/
+
+[21]https://www.creativemechanisms.com/gear
 
 
 
