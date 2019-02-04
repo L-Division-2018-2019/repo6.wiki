@@ -101,7 +101,7 @@ Gears, high power lasers, dc motors, wires, power supply, aluminum plates, tapes
 	
 ### 1.	DC Motors:
 
-A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force”.                                                                        
+A motor is an electrical machine or a device which converts electrical energy to mechanical energy. DC motors are based on the principle that “whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force”.[20]                                                                    
 <p align="center"><img src="https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg">
 
 <p align="center">Fig.6 DC Motor[4] 
@@ -264,6 +264,8 @@ A normal paper cutting machine used for commercial purposes by designers, artist
 [18] https://www.aliexpress.com/item/500mW-2500mW-Mini-Laser-Cutting-Machine-Size-30-40cm-Laser-Carving-Machine-DIY-CNC-3040
 
 [19]https://www.google.com/search?biw=1536&bih=722&tbm=isch&sa=1&ei=lwZXXMOsOYfgvATIh6roBw&q=hydraulic+paper+cutting+machine+manual&oq=hydraulic+paper+cutting+machine+manual&gs_l=img.3...121303.124404..125026...0.0..0.202.1033.5j4j1......1....1..gws-wiz-img.......0i8i7i30.MN5zOlqxqjA#imgrc=E6fPS2af3glleM
+
+[20]https://www.magneticinnovations.com/dc-motor-how-it-works/
 
 
 
