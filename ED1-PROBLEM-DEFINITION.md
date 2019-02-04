@@ -37,13 +37,15 @@ Following was the information obtained through basic research an customer intera
 
 **1.1 List of design objectives**
 
-a. The machine should be made safe(low power laser,tinted glass sheets).
+a. The machine should be made safe.
 
-b. The machine should be affordable(less initial cost, low maintenance). 
+b. The machine should have a low initial cost as well as a low maintenance cost. 
+ 
+c. The machine should be easy to use.
 
-c. The machine should be user-friendly (easy to use, easy to carry).
+d. The machine should work precisely and accurately. 
 
-d. The machine should work properly without any obstruction(smooth and efficient working). 
+e. Wastage of the paper should be minimum.
 
 
 **1.2 Prioritize the identified design objectives**
@@ -66,13 +68,13 @@ Based on the information gathered through interaction with the client, initial s
 
 **1.3 Identify constraints**
 
-1. Cost of the machine should not exceed Rs 4000/-(Based on our prototype).
+1. Cost of the machine should range between Rs. 3000 to Rs. 5000.
 
-2. The machine should not exceed 5kgs(According to our prototype).
+2. The machine should not exceed 5kgs.
 
-3. Size of the machine should not exceed 40cmx30cmx14cm(Based on our prototype).
+3. The machine should be able to cut on at least an a4 sized paper.
 
-**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe, affordable, efficient,shock-proof, noiseless and user-friendly."Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed 5kgs. Size of the machine should not exceed 40cmx30cmx14cm."**
+**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe to use, affordable, efficient, shock-proof, noiseless and user-friendly. "Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut on at least an a4 sized paper."**
 
 **1.4 Establish functions**
 
@@ -86,15 +88,15 @@ A function involves the following two components.
 
 Consider Paper Cutting and Punching Machine example
 
-1.Machine should **perform** **cutting** and **punching** at the same time.
+1. The machine should **perform** accurate and precise **cutting**.
 
 2. It should **cut** the edges of paper without deformations.
 
 3. It should **indicate** the process of completion.
 
-4. It should **create** various patterns and shapes.
+4. It should **create** various patterns and shapes on the same sheet of paper.
 
-**Revised problem definition 3:** **"Design an efficient and user-friendly Paper Cutting and Punching Machine which can perform cutting and punching at the same time and cut the edges of paper without deformations. Cost of the machine should not exceed Rs 4000/- and weight of the machine should not exceed 5kgs. Size of the machine should not exceed 40cmx30cmx14cm."**
+**Revised problem definition 3:** "Design a Paper Cutting and Punching Machine which should be safe to use, affordable, efficient, shock-proof, noiseless and user-friendly. "Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut on at least an a4 sized paper."**
 
 
 
