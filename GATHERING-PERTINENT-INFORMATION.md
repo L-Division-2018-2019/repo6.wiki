@@ -124,7 +124,7 @@ A gear is a rotating machine which has teeth on its periphery which are used to 
 
 ### 3.	Lasers:
 
-A laser is a device which emits light through optical amplification. Lasers can be divided based on their wavelength, power or intensity. Powerful lasers are hazardous when exposed directly on human skin and eyes. Hence these lasers are used for cutting fibers and metals in industries. Also, laser cutting is very accurate and precise. Highly powerful lasers, when exposed to materials, heat the material quickly and hence the part of the material exposed gets vaporized creating a void. Thus exposing the laser at correct positions, we get desired shapes.
+A laser is a device which emits light through optical amplification. Lasers can be divided based on their wavelength, power or intensity. Powerful lasers are hazardous when exposed directly on human skin and eyes. Hence these lasers are used for cutting fibers and metals in industries. Also, laser cutting is very accurate and precise. Highly powerful lasers, when exposed to materials, heat the material quickly and hence the part of the material exposed gets vaporized creating a void. Thus exposing the laser at correct positions, we get desired shapes.[22]
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lasertechnik06.jpg/375px-Lasertechnik06.jpg">
 
@@ -158,7 +158,7 @@ Laser cutting is a thermal separation process. Laser cutting works by directing 
 
 ### How it Works:
 
-A laser paper-cutter machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment we feature on our site. It features a small, high-powered beam of light that cuts the paper by heating it. It channels the way in which atoms release photons and send them into a powerful beam. The laser beam is able to cut materials such as paper because it can melt, burn, or vaporize materials away.
+A laser paper-cutter machine is somewhat like a smaller version of some of the industrial-level laser-cutting equipment we feature on our site. It features a small, high-powered beam of light that cuts the paper by heating it. It channels the way in which atoms release photons and send them into a powerful beam. The laser beam is able to cut materials such as paper because it can melt, burn, or vaporize materials away.[17]
 
 ### Advantages of a laser cutting and punching machine over other machines:
 1. Power adjustable by software.
@@ -173,7 +173,7 @@ After observing in and around our society or society or surroundings, the follow
 
 ### **1. High intensity lasers:**
 
-In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to an increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are a fundamental part of our model. Lasers having an output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers up to 100gsm.
+In laser cutting machines, when the material to be cut is exposed to a laser of definite wavelength, it leads to an increase in temperature of the material. And hence the material at the exposed location vaporizes or melts and hence we get the desired shapes. Hence lasers are a fundamental part of our model. Lasers having an output power of 100W to 1000W are used for fabric and wood cutting. Lasers having 1000mW are fine to cut papers up to 100gsm.[23]
 
 <p align="center"><img src="https://cdn.shopify.com/s/files/1/1498/2894/products/high-intensity-green-laser-pointer-14.jpg">
 
@@ -268,6 +268,10 @@ A normal paper cutting machine used for commercial purposes by designers, artist
 [20]https://www.magneticinnovations.com/dc-motor-how-it-works/
 
 [21]https://www.creativemechanisms.com/gear
+
+[22]https://www.britannica.com/technology/laser
+
+[23]https://www.iop.org/publications/iop/archive/file_52137.pdf
 
 
 
