@@ -63,7 +63,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
-**Problem Definition 1:** **"Design a Paper Cutting and Punching Machine which should be safe, affordable, efficient,shock-proof, noiseless and user-friendly."**
+**Problem Definition 1:** **"Design a Paper Cutting and Punching Machine which should be safe for users, affordable, shock-proof and noiseless."**
 
 
 **1.3 Identify constraints**
@@ -72,9 +72,9 @@ Based on the information gathered through interaction with the client, initial s
 
 2. The machine should not exceed 5kgs.
 
-3. The machine should be able to cut on at least an A4 size paper.
+3. The machine should be able to cut at least an A4 size paper.
 
-**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe to use, affordable, efficient, shock-proof and noiseless."Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut on at least an A4 size paper."**
+**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe to use, affordable,  shock-proof and noiseless."Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut at least an A4 size paper."**
 
 **1.4 Establish functions**
 
@@ -96,7 +96,7 @@ Consider Paper Cutting and Punching Machine example
 
 4. It should **create** various patterns and shapes on the same sheet of paper.
 
-**Revised problem definition 3:** "Design a Paper Cutting and Punching Machine which should be safe to use, affordable, efficient, shock-proof and noiseless "Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut on at least an A4 size paper."**
+**Revised problem definition 3:** "Design a Paper Cutting and Punching Machine which should be safe to use, affordable,  shock-proof and noiseless "Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut on at least an A4 size paper.It should indicate the process of completion.It should create various patterns and shapes on the same sheet of paper."**
 
 
 
