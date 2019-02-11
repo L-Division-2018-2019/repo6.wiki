@@ -96,8 +96,7 @@ Consider Paper Cutting and Punching Machine example
 
 4. It should **create** various patterns and shapes on the same sheet of paper.
 
-**Revised problem definition 3:** "Design a Paper Cutting and Punching Machine which should be safe to use, affordable,  shock-proof and noiseless "Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut on at least an A4 size paper.It should indicate the process of completion.It should create various patterns and shapes on the same sheet of paper."**
-
+"Design a paper cutting machine and punching machine which should be safe to use affordable and noiseless. The weight of the machine should not exceed 6kgs. The size of the machine should be approximately 15×17×8 inches,so that it can cut at least an A4 size paper. It can cut a paper of 50-100gsm. It should indicate the process of completion and cut various she's that involve lines and curves.
 
 
 
