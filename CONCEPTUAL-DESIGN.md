@@ -62,6 +62,7 @@ Steps|User Actions|System Behavior
 ### Glass Box Representation 
 
 
+![capture1](https://user-images.githubusercontent.com/46932482/52651273-e38b0880-2f11-11e9-9fc8-5726b58d2768.PNG)
 
 
 
