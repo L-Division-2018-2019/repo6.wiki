@@ -9,18 +9,18 @@
 
 ### Main functions of the system
 
-1. Collecting Input.
+1. Collecting the input.
 
 2.Cutting the paper into required shapes.
 
 3.Indicating the completion of the process.
 
 
-### User Interaction-System Behaviour
+### User Interaction-System Behavior
 
 **COLLECTING INPUT**
 
-Steps | User Actions | System Behaviour
+Steps | User Actions | System Behavior
 -|-|-|
 1.|Load Paper| 
 2.| |Accept Paper
@@ -30,7 +30,7 @@ Steps | User Actions | System Behaviour
 
 **CUTTING PAPER**
 
-Steps|User Actions| System Behaviour
+Steps|User Actions| System Behavior
 -|-|-|
 1.| |Send Layout to CNC.
 2.| |Layout processed.
@@ -43,10 +43,10 @@ Steps|User Actions| System Behaviour
 **NOTIFICATION**
 
 
-Steps|User Actions|System Behaviour
+Steps|User Actions|System Behavior
 -|-|-|
 1.| |Notify the process of completion.
-2.|Collect the chapes cut|
+2.|Collect the shapes cut|
 
 
 
