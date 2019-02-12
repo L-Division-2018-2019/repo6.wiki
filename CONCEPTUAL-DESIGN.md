@@ -7,9 +7,6 @@
 
 
 
-
-
-
 ### Main functions of the system
 
 1. Collecting Input.
