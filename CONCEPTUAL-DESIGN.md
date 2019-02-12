@@ -1,5 +1,5 @@
 ## Paper Cutting And Punching Machine
-### Black Box Represenation
+### Black Box Representation
 
 
 
@@ -13,11 +13,34 @@
 ### Main functions of the system
 
 1. Collecting Input.
+
 2.Cutting the paper into required shapes.
+
 3.Indicating the completion of the process.
+
 
 ### User Interaction-System Behaviour
 
+**COLLECTING INPUT**
+
+Steps | User Actions | System Behaviour
+-|-|-|
+1.|Load Paper| 
+2.| |Accept Paper
+3.| Input Design|
+4.| |Accept Design
+5.| |Create a layout 
+
+**CUTTING PAPER**
+
+Steps|User Actions| System Behaviour
+-|-|-|
+1.| |Send Layout to CNC.
+2.| |Layout processed.
+3.| |Place the cutting device at initial position.
+4.| |Start functioning of the cutting device.
+5.| |Move the cutter according to the design.
+6.| |Cut the paper.
 
 
 
@@ -29,5 +52,12 @@
 
 
 ### Glass Box Representation 
+
+
+
+
+
+
+
 
 ### Morphological Chart
