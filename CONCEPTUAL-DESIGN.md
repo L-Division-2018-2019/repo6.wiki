@@ -43,6 +43,17 @@ Steps|User Actions| System Behaviour
 6.| |Cut the paper.
 
 
+**NOTIFICATION**
+
+
+Steps|User Actions|System Behaviour
+-|-|-|
+1.| |Notify the process of completion.
+2.|Collect the chapes cut|
+
+
+
+
 
 
 
