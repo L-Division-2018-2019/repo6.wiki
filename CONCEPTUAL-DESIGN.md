@@ -58,6 +58,9 @@ Steps|User Actions|System Behavior
 ### Functional Tree
 
 
+![capture3](https://user-images.githubusercontent.com/46932482/52658426-fce78100-2f20-11e9-80e6-06f86a8b0853.PNG)
+
+
 
 ### Glass Box Representation 
 
