@@ -72,3 +72,11 @@ Steps|User Actions|System Behaviour
 
 
 ### Morphological Chart
+
+Alternative means of achieving the functions.
+
+Function| Mean1| Mean2| Mean3
+-|-|-|-|
+1.Input Supply| AC supply|Battery|-
+2.Movement| Paper Movement| Cutter Movement|-
+3.Cutting| Using Lasers| Using Blades|Dye Cutting
