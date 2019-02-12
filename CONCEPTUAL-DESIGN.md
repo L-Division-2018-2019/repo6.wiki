@@ -2,7 +2,7 @@
 ### Black Box Representation
 
 
-
+![capture](https://user-images.githubusercontent.com/46932482/52644940-ccdeb480-2f05-11e9-82d6-5c1fb59f58c4.PNG)
 
 
 
