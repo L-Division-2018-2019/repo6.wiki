@@ -22,9 +22,10 @@
 
 Steps | User Actions | System Behaviour|
 -|-|-|
-1|Load Paper|Accept Paper|
-2|Input Design|Accept Design|
-3| |Create a layout| 
+1.|Load Paper|Accept Paper|
+2.|Input Design|
+3.| |Accept Design
+4.| |Create a layout| 
 
 **CUTTING PAPER**
 
