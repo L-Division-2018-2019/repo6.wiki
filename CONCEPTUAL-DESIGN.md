@@ -58,7 +58,8 @@ Steps|User Actions|System Behavior
 ### Functional Tree
 
 
-![img](https://user-images.githubusercontent.com/46890852/52691286-72d20380-2f86-11e9-843f-5c35e111fe9f.PNG)
+
+![img1](https://user-images.githubusercontent.com/46890852/52691897-4ae39f80-2f88-11e9-8707-6446910a843b.PNG)
 
 
 
