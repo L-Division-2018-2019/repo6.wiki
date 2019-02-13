@@ -66,7 +66,7 @@ Steps|User Actions|System Behavior
 
 
 
-![capture1](https://user-images.githubusercontent.com/46890852/52690714-9431f000-2f84-11e9-90fe-c6dc532da29c.PNG)
+![image](https://user-images.githubusercontent.com/46890852/52690846-fe4a9500-2f84-11e9-9e57-9e6082d2ef36.PNG)
 
 
 
