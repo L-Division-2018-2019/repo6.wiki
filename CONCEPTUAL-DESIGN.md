@@ -20,13 +20,11 @@
 
 **COLLECTING INPUT**
 
-Steps | User Actions | System Behavior
+Steps | User Actions | System Behaviour|
 -|-|-|
-1.|Load Paper| 
-2.| |Accept Paper
-3.| Input Design|
-4.| |Accept Design
-5.| |Create a layout 
+1|Load Paper|Accept Paper|
+2|Input Design|Accept Design|
+3|Input Shape |Create a layout| 
 
 **CUTTING PAPER**
 
