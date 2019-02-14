@@ -22,10 +22,11 @@
 
 Steps | User Actions | System Behaviour|
 -|-|-|
-1.|Load Paper|Accept Paper|
-2.|Input Design|
-3.| |Accept Design
-4.| |Estimate the area| 
+1.|Load Paper| |
+2.| |Receive Paper
+3.|Input Design|
+4.| |Accept Design
+5.| |Estimate the area| 
 
 **CUTTING PAPER**
 
