@@ -25,7 +25,7 @@ Steps | User Actions | System Behaviour|
 1.|Load Paper|Accept Paper|
 2.|Input Design|
 3.| |Accept Design
-4.| |Create a layout| 
+4.| |Estimate the area| 
 
 **CUTTING PAPER**
 
