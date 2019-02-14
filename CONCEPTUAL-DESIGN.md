@@ -83,3 +83,17 @@ Function| Mean1| Mean2| Mean3
 1.Input Supply| AC supply|Battery|-
 2.Movement of the cutter| Cartesian| Polar|-
 3.Cutting| Using Lasers| Using Blades|Dye Cutting
+
+## Conceptual designs
+
+### Design 1
+![design1](https://user-images.githubusercontent.com/46890852/52760278-f9451e80-3034-11e9-8b67-0a617115b378.PNG)
+
+### Design 2
+![whatsapp image 2019-02-14 at 08 38 29 1](https://user-images.githubusercontent.com/46890852/52760298-0cf08500-3035-11e9-9e6c-8bc5d609a42c.jpeg)
+
+### Design 3
+![whatsapp image 2019-02-14 at 08 38 28](https://user-images.githubusercontent.com/46890852/52760356-40cbaa80-3035-11e9-9e2b-c58e2166a8ce.jpeg)
+
+### Design 4
+![whatsapp image 2019-02-14 at 08 38 29 2](https://user-images.githubusercontent.com/46890852/52760339-2d204400-3035-11e9-8483-371cbf489737.jpeg)
