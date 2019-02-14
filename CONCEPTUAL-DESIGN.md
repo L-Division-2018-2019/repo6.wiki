@@ -9,7 +9,7 @@
 
 ### Main functions of the system
 
-1.Collecting the input.
+1.Receive the input.
 
 2.Cutting the paper into required shapes.
 
