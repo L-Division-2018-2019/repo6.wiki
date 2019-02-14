@@ -33,8 +33,8 @@ Steps | User Actions | System Behaviour|
 Steps|User Actions| System Behavior
 -|-|-|
 1.| |Send Layout to CNC.
-2.| |Layout processed.
-3.| |Place the cutting device at initial position.
+2.| |Fix the initial position.
+3.| |Bring the cutting device at initial position.
 4.| |Start functioning of the cutting device.
 5.| |Move the cutter according to the design.
 6.| |Cut the paper.
