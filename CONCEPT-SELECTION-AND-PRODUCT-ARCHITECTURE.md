@@ -29,5 +29,24 @@ The Best Concept selected is Design Idea 4
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
 1.|Safe to Use| 9 | Machine is completely covered. No moving part outside the machine case.
-|Accuracy| 0 | Dye has to be changed for every design.
-  |
+| |Accuracy| 0 | Dye has to be changed for every design.
+| |Portability| -7 | Machine will be too heavy to carry.
+| |Use of Standard Parts| -4 | Parts are not easily available.
+| |Affordable| -5 | Parts required are costly.
+
+
+Design Idea No| Objective | Score given | Justification
+-|-|-|-|
+3.|Safe to Use| 0 | As safe as datum as cutters are used.
+| |Accuracy| -8 | Mechanical(blades) are not as accurate as lasers.
+| |Portability| 7 | MAchine will be lighter than datum.
+| |Use of Standard Parts| 4 | EAsy availability of standard parts.
+| |Affordable| 5 | Parts used cost less than lase based machine.
+
+Design Idea No| Objective | Score given | Justification
+-|-|-|-|
+4.|Safe to Use| 0 | As safe as datum(both use lasers).
+| |Accuracy| 8 | More accurate than datum because of its sturdy moving parts.
+| |Portability| 7 | Can be comfortably moved as it is compact than datum.
+| |Use of Standard Parts| 4 | Supporting frame is easily available as compared to the moving arms of datum.
+| |Affordable| 0 | It costs almost same as datum as both use lasers.
