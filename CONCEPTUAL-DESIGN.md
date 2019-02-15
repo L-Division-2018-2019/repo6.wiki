@@ -18,7 +18,7 @@
 
 ### User Interaction-System Behavior
 
-**COLLECTING INPUT**
+**RECIEVING INPUT**
 
 Steps | User Actions | System Behaviour|
 -|-|-|
