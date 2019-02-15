@@ -23,3 +23,11 @@ Total| | -7 | | 8 | 19
 
 
 The Best Concept selected is Design Idea 4
+
+
+# Justification of PUGH Chart
+Design Idea No| Objective | Score given | Justification
+-|-|-|-|
+1.|Safe to Use| 9 | Machine is completely covered. No moving part outside the machine case.
+|Accuracy| 0 | Dye has to be changed for every design.
+  |
