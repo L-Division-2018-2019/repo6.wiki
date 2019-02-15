@@ -82,7 +82,7 @@ Function| Mean1| Mean2| Mean3
 -|-|-|-|
 1.Input Supply| AC supply|Battery|-
 2.Movement of the cutter| Cartesian| Polar|-
-3.Cutting| Using Lasers| Using Blades|Dye Cutting
+3.Cutting| Using Lasers| Using Blades|Guillotine Trimmer
 
 ## Conceptual designs
 
