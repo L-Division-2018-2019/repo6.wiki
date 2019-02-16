@@ -50,3 +50,7 @@ Design Idea No| Objective | Score given | Justification
 | |Portability| 7 | Can be comfortably moved as it is compact than datum.
 | |Use of Standard Parts| 4 | Supporting frame is easily available as compared to the moving arms of datum.
 | |Affordable| 0 | It costs almost same as datum as both use lasers.
+
+# Selected Design
+
+![whatsapp image 2019-02-14 at 08 38 29 2](https://user-images.githubusercontent.com/46890852/52895376-8cba5300-31df-11e9-8752-e5dffe40fa67.jpeg)
