@@ -54,3 +54,32 @@ Design Idea No| Objective | Score given | Justification
 # Selected Design
 
 ![whatsapp image 2019-02-14 at 08 38 29 2](https://user-images.githubusercontent.com/46890852/52895376-8cba5300-31df-11e9-8752-e5dffe40fa67.jpeg)
+
+## Identified Sub System List
+Sl.no| Sub System Name
+-|-|
+1| Input
+2|Cutting
+3|Notification
+
+## Interaction Details:
+### Material interaction: Paper
+### Energy interaction: Electrical energy, Light energy
+### Data interaction: Shape to be cut, Notification at the end of process
+### Spatial interaction: 
+
+Sub System 1 (Input)| | | 
+-|-|-|
+| |Sub System 2|Sub System 3
+Energy interaction|1|0
+Data interaction|1|0
+Material interaction|1|0
+Spatial interaction| |
+
+Sub System 2(Cutting)| | | 
+-|-|-|
+| |Sub System 1|Sub System 3
+Energy interaction|1|1
+Data interaction|1|1
+Material interaction|1|1
+Spatial interaction| |
