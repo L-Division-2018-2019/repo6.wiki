@@ -83,3 +83,11 @@ Energy interaction|1|1
 Data interaction|1|1
 Material interaction|1|1
 Spatial interaction| |
+
+Sub System 3(Notification)| | | 
+-|-|-|
+| |Sub System 1|Sub System 2
+Energy interaction|0|1
+Data interaction|0|1
+Material interaction|0|1
+Spatial interaction| |
