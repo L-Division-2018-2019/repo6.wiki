@@ -59,7 +59,8 @@ Design Idea No| Objective | Score given | Justification
 
 ![1](https://user-images.githubusercontent.com/46932482/52944896-89b59300-3396-11e9-96c5-146f27151a4c.PNG)
 
-
+## Component Hierarchy
+![capture](https://user-images.githubusercontent.com/46890852/52945352-8e2e7b80-3397-11e9-8c14-05da603c493f.PNG)
 
 ## Identified Sub System List
 Sl.no| Sub System Name
