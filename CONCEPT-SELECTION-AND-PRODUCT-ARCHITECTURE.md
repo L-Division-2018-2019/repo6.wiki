@@ -57,7 +57,7 @@ Design Idea No| Objective | Score given | Justification
 
 ## Clustering of sub_function and function int to sub system in glass box.
 
-![capture](https://user-images.githubusercontent.com/46932482/52944753-288dbf80-3396-11e9-9dab-fb7743bac0b4.PNG)
+![1](https://user-images.githubusercontent.com/46932482/52944896-89b59300-3396-11e9-96c5-146f27151a4c.PNG)
 
 
 
