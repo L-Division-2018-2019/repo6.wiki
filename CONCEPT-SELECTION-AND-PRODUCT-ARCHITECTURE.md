@@ -73,7 +73,7 @@ Sl.no| Sub System Name
 ### Material interaction: Paper
 ### Energy interaction: Electrical energy, Light energy
 ### Data interaction: Shape to be cut, Notification at the end of process
-### Spatial interaction: 
+### Spatial interaction: Mechanical movement of cutter 
 
 Sub System 1 (Input)| | | 
 -|-|-|
@@ -81,21 +81,21 @@ Sub System 1 (Input)| | |
 Energy interaction|1|0
 Data interaction|1|0
 Material interaction|1|0
-Spatial interaction| |
+Spatial interaction|1 |0
 
 Sub System 2(Cutting)| | | 
 -|-|-|
 | |Sub System 1|Sub System 3
 Energy interaction|1|1
 Data interaction|1|1
-Material interaction|1|1
-Spatial interaction| |
+Material interaction|0|0
+Spatial interaction|0 |0
 
 Sub System 3(Notification)| | | 
 -|-|-|
 | |Sub System 1|Sub System 2
 Energy interaction|0|1
 Data interaction|0|1
-Material interaction|0|1
-Spatial interaction| |
+Material interaction|0|0
+Spatial interaction|0 |0
 
