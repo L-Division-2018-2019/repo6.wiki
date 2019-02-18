@@ -39,8 +39,8 @@ Design Idea No| Objective | Score given | Justification
 -|-|-|-|
 3.|Safe to Use| 0 | As safe as datum as cutters are used.
 | |Accuracy| -8 | Mechanical(blades) are not as accurate as lasers.
-| |Portability| 7 | MAchine will be lighter than datum.
-| |Use of Standard Parts| 4 | EAsy availability of standard parts.
+| |Portability| 7 | Machine will be lighter than datum.
+| |Use of Standard Parts| 4 | Easy availability of standard parts.
 | |Affordable| 5 | Parts used cost less than lase based machine.
 
 Design Idea No| Objective | Score given | Justification
@@ -91,3 +91,4 @@ Energy interaction|0|1
 Data interaction|0|1
 Material interaction|0|1
 Spatial interaction| |
+
