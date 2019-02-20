@@ -83,6 +83,13 @@ Data interaction|1|0
 Material interaction|1|0
 Spatial interaction|1 |0
 
+Explanation:
+System 1 --> System 2
+Energy-Electrical
+Data-Shape
+Material-Paper to be cut
+Spatial-
+
 Sub System 2(Cutting)| | | 
 -|-|-|
 | |Sub System 1|Sub System 3
@@ -91,6 +98,12 @@ Data interaction|1|1
 Material interaction|0|0
 Spatial interaction|0 |0
 
+Explanation:
+System 2 --> System 3
+Energy-Electrical
+Data-Notification
+
+
 Sub System 3(Notification)| | | 
 -|-|-|
 | |Sub System 1|Sub System 2
@@ -98,4 +111,12 @@ Energy interaction|0|1
 Data interaction|0|1
 Material interaction|0|0
 Spatial interaction|0 |0
+
+Explanation:
+System 1 --> System 2
+Energy-Electrical
+Data-Shape
+Material-Paper to be cut
+Spatial-
+
 
