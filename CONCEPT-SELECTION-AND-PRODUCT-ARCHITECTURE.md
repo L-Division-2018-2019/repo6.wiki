@@ -83,12 +83,12 @@ Data interaction|1|0
 Material interaction|1|0
 Spatial interaction|1 |0
 
-Explanation:
-System 1 --> System 2
-Energy-Electrical
-Data-Shape
-Material-Paper to be cut
-Spatial-
+**Explanation**:<br>
+System 1 --> System 2<br>
+Energy-Electrical<br>
+Data-Shape<br>
+Material-Paper to be cut<br>
+Spatial-Stepper motor<br>
 
 Sub System 2(Cutting)| | | 
 -|-|-|
@@ -98,25 +98,25 @@ Data interaction|1|1
 Material interaction|0|0
 Spatial interaction|0 |0
 
-Explanation:
-System 2 --> System 3
-Energy-Electrical
-Data-Notification
+**Explanation**:<br>
+System 2 --> System 3<br>
+Energy-Electrical<br>
+Data-Notification<br>
 
+System 2 --> System 1<br>
+Energy-Electrical<br>
+Data-Notification<br>
 
 Sub System 3(Notification)| | | 
 -|-|-|
 | |Sub System 1|Sub System 2
-Energy interaction|0|1
-Data interaction|0|1
+Energy interaction|0|0
+Data interaction|0|0
 Material interaction|0|0
 Spatial interaction|0 |0
 
-Explanation:
-System 1 --> System 2
-Energy-Electrical
-Data-Shape
-Material-Paper to be cut
-Spatial-
+
+
+
 
 
