@@ -1,2 +1,34 @@
 # Subsystem 1-
-           ** INPUT**
+           INPUT
+
+Circuit diagram-
+
+![input](https://user-images.githubusercontent.com/46932482/54514125-49d6d100-497f-11e9-99ac-f10435218851.PNG)
+
+
+Flowchart-
+
+[Input(1).docx](https://github.com/L-Division-2018-2019/repo6/files/2976831/Input.1.docx)
+
+
+Bill-
+
+[bill_input.docx](https://github.com/L-Division-2018-2019/repo6/files/2976834/bill_input.docx)
+
+
+
+# Subsystem 2-
+        CUTTING
+
+Circuit diagram-
+
+![laser](https://user-images.githubusercontent.com/46932482/54514302-cec1ea80-497f-11e9-8d66-8dc2bcf978ea.PNG)
+
+Flowchart-
+
+[Cutting.docx](https://github.com/L-Division-2018-2019/repo6/files/2976844/Cutting.docx)
+
+Bill-
+
+[bill_cutting.docx](https://github.com/L-Division-2018-2019/repo6/files/2976847/bill_cutting.docx)
+
