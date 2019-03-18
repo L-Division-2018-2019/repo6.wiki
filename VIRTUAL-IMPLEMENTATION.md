@@ -13,7 +13,7 @@ Flowchart-
 
 Bill-
 
-![b_in](https://user-images.githubusercontent.com/46932482/54514709-e0f05880-4980-11e9-8d20-e9abcf66723a.PNG)
+![Capture](https://user-images.githubusercontent.com/46932482/54517085-c4efb580-4986-11e9-8b19-bf13dd806c44.PNG)
 
 
 
