@@ -30,5 +30,5 @@ Flowchart-
 
 Bill-
 
-![b_c](https://user-images.githubusercontent.com/46932482/54514835-2745b780-4981-11e9-8cb0-4df64bbba916.PNG)
+![b_cut](https://user-images.githubusercontent.com/46932482/54517001-8b1eaf00-4986-11e9-94ec-06a0dbf6fb8d.PNG)
 
