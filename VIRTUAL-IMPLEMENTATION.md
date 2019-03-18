@@ -8,7 +8,7 @@ Circuit diagram-
 
 Flowchart-
 
-[Input(1).docx](https://github.com/L-Division-2018-2019/repo6/files/2976831/Input.1.docx)
+
 
 
 Bill-
@@ -26,7 +26,7 @@ Circuit diagram-
 
 Flowchart-
 
-![cut](https://user-images.githubusercontent.com/46932482/54514586-8f47ce00-4980-11e9-89dd-f86e39c36649.PNG)
+
 
 Bill-
 
