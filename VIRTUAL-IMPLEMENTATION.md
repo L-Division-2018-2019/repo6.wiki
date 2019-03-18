@@ -13,7 +13,7 @@ Flowchart-
 
 Bill-
 
-[bill_input.docx](https://github.com/L-Division-2018-2019/repo6/files/2976834/bill_input.docx)
+![b_in](https://user-images.githubusercontent.com/46932482/54514709-e0f05880-4980-11e9-8d20-e9abcf66723a.PNG)
 
 
 
