@@ -11,7 +11,6 @@ Flowchart-
 
 
 
-Bill-
 
 ![Capture](https://user-images.githubusercontent.com/46932482/54517085-c4efb580-4986-11e9-8b19-bf13dd806c44.PNG)
 
@@ -28,7 +27,13 @@ Flowchart-
 
 
 
-Bill-
 
 ![b_cut](https://user-images.githubusercontent.com/46932482/54517001-8b1eaf00-4986-11e9-94ec-06a0dbf6fb8d.PNG)
 
+
+Subsystem 3-
+          NOTIFICATION
+
+Circuit diagram-
+
+![notification](https://user-images.githubusercontent.com/46932482/54517260-33347800-4987-11e9-9474-762c7019c10f.PNG)
