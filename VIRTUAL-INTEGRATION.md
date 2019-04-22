@@ -1,6 +1,6 @@
 Flowchart-
 
-![5](https://user-images.githubusercontent.com/46932482/56484753-c1ec6580-64ee-11e9-9610-c0365db32196.PNG)
+
 
 Circuit Diagram-
 
@@ -9,3 +9,5 @@ Circuit Diagram-
 
 
 Bill Of Materials-
+
+![5](https://user-images.githubusercontent.com/46932482/56484753-c1ec6580-64ee-11e9-9610-c0365db32196.PNG)
