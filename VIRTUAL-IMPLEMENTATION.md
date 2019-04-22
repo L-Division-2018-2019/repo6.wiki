@@ -7,6 +7,7 @@ Circuit diagram-
 
 
 Flowchart-
+
 ![Input_flowchart](https://user-images.githubusercontent.com/46932482/56483499-fa3c7580-64e7-11e9-92c3-699f54265d81.jpg)
 
 
