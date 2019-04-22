@@ -21,7 +21,7 @@ Flowchart-
 
 Circuit diagram-
 
-![laser](https://user-images.githubusercontent.com/46932482/54514302-cec1ea80-497f-11e9-8d66-8dc2bcf978ea.PNG)
+![2](https://user-images.githubusercontent.com/46932482/56484362-cd3e9180-64ec-11e9-8053-e03061b86539.PNG)
 
 Flowchart-
 
