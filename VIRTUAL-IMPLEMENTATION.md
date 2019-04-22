@@ -25,7 +25,7 @@ Circuit diagram-
 
 Flowchart-
 
-
+![Laser_Flowchart](https://user-images.githubusercontent.com/46932482/56483952-b008c380-64ea-11e9-931f-65a84f94308d.jpg)
 
 
 ![b_cut](https://user-images.githubusercontent.com/46932482/54517001-8b1eaf00-4986-11e9-94ec-06a0dbf6fb8d.PNG)
@@ -37,6 +37,10 @@ Subsystem 3-
 Circuit diagram-
 
 ![notification](https://user-images.githubusercontent.com/46932482/54517260-33347800-4987-11e9-9474-762c7019c10f.PNG)
+
+Flowchart-
+
+![Notification](https://user-images.githubusercontent.com/46932482/56483966-c44cc080-64ea-11e9-9850-9a9d44db4974.jpg)
 
 
 ![Capture1](https://user-images.githubusercontent.com/46932482/54517364-755db980-4987-11e9-9c9f-460887d2fd27.PNG)
