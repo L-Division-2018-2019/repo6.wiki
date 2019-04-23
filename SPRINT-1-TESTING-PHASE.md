@@ -1,0 +1,5 @@
+## Functionality Test Report:
+Drivers are installed on the control board and a DC power supply of 12V 5A is given through an adapter.X-axis stepper motor is checked through GRBL software.
+
+
+**Working**
