@@ -1,2 +1,2 @@
 ## Functionality Test Report:
-Y-axis motor is working.
+Y-axis motor unit: working.
