@@ -1,10 +1,16 @@
 ## Building Phase:
-Fixing of laser on aluminium clamp.Adjusting the space of about 3 mm between laser and the surface of paper.
-Mounting of control board,motor driver and laser driver.
+This phase includes fixing of laser on aluminium clamp.Laser module is then adjusted on the aluminium rods of the y-axis and the space between the laser and the surface of the paper is adjusted as per the required intensity.
+Control board of the laser is mounted and the connections are made particularly.
+
 ## Sub System name:Installation of  laser unit
 
 
-## Fabrication Plan:  
+## Fabrication Plan: 
+
+| Part | Fabrication Plan
+|------|------|
+Aluminium Clamp | Holding the laser module
+Laser module | Cutting of the paper 
 
 ## Interaction aspect details:
 
