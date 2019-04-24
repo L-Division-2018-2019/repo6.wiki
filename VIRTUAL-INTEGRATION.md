@@ -1,6 +1,6 @@
 Flowchart-
 
-
+![6](https://user-images.githubusercontent.com/46932482/56670208-0edb6200-66d0-11e9-9cc2-c7da27e2dd85.PNG)
 
 Circuit Diagram-
 
