@@ -1,5 +1,5 @@
 ## Building Phase:
-This phase includes fixing of laser on aluminium clamp.Laser module is then adjusted on the aluminium rods of the y-axis and the space between the laser and the surface of the paper is adjusted as per the required intensity.
+This phase includes fixing of laser on aluminium clamp.Laser module is then adjusted on the aluminium rods of the x-axis and the space between the laser and the surface of the paper is adjusted as per the required intensity.
 Control board of the laser is mounted and the connections are made particularly.
 
 ## Sub System name:Installation of  laser unit
