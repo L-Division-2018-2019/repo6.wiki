@@ -1,4 +1,6 @@
-## PROBLEM IDENTIFIED:Nowadays there is lot of competition in the market.So there is a need of developing a different and a new mechanism of paper cutting.
+## PROBLEM IDENTIFIED:
+
+Nowadays there is lot of competition in the market.So there is a need of developing a different and a new mechanism of paper cutting.
 
 
 ## OVERVIEW OF THE SOLUTION: 
