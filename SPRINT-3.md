@@ -12,7 +12,9 @@ Control board of the laser is mounted and the connections are made particularly.
 Aluminium Clamp | Holding the laser module
 Laser module | Cutting of the paper 
 
-## Interaction aspect details: Laser is the chief part of cutting system. It moves according to the co-ordinates inputted. There is interaction between all the sprint.
+## Interaction aspect details:
+
+ Laser is the chief part of cutting system. It moves according to the co-ordinates inputted. There is interaction between all the sprint.
 (x-axis moves the laser module horizontally)
 (y-axis moves the laser module vertically) 
 
