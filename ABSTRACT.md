@@ -1,6 +1,8 @@
 ## PROBLEM IDENTIFIED:
 
 Nowadays there is lot of competition in the market.So there is a need of developing a different and a new mechanism of paper cutting.
+Design a paper cutting machine and punching machine which should be safe to use , affordable and noiseless. The size of the machine should be approximately 18×24×8 inches,so that it can cut at least an A4 size paper. It can cut a paper of 50-100gsm. It should cut various shapes that involve lines and curves.
+
 
 
 ## OVERVIEW OF THE SOLUTION: 
