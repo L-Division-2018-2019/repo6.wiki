@@ -22,4 +22,8 @@ Assembly of sprint 1 is completed.
 
 ## Program:
 
+Rectangle -
+
+![Capture](https://user-images.githubusercontent.com/46932482/56860289-a7b0fc80-69b2-11e9-836d-d03402617490.PNG)
+
 ## Build Sub System View:
