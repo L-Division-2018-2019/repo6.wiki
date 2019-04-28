@@ -30,3 +30,11 @@ Spiral
 
 
 ## Built subsystem view:
+
+
+
+![6](https://user-images.githubusercontent.com/46890852/56864181-fd020380-69dc-11e9-96a5-3117f54c58c1.PNG)
+
+
+
+![7](https://user-images.githubusercontent.com/46890852/56864188-12772d80-69dd-11e9-854d-7ec439a80863.PNG)
