@@ -7,11 +7,11 @@ Assembly of sprint 2 is completed.
 ## Fabrication Plan:
 |    Part   | Dimensions |    Fabrication Plan    |
 |-----------|------------|------------------------|
-|Wooden Bar |            |  Cutting and Sanding   |
-|Nylon Foam sheet|        |Cutting,sanding and drilling of holes| 
-|Aluminium supporting rods|          |Cutting|
-|Iron screw rod|                    |Cutting and bends are removed on a pressing machine.| 
-|Aluminium holder|                  |Cutting and drilling |
+|Wooden Bar |       24 * 18 inch     |  Cutting and Sanding   |
+|Nylon Foam sheet|     --   |Cutting,sanding and drilling of holes| 
+|Aluminium supporting rods|     2 * 18 inch     |Cutting|
+|Iron screw rod|           18 inch         |Cutting and bends are removed on a pressing machine.| 
+|Aluminium holder|          --        |Cutting and drilling |
 
 
 
