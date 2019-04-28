@@ -1,7 +1,9 @@
-## PROBLEM IDENTIFIED:
+## PROBLEM IDENTIFIED:Nowadays there is lot of competition in the market.So there is a need of developing a different and a new mechanism of paper cutting.
 
 
-## OVERVIEW OF THE SOLUTION:
+## OVERVIEW OF THE SOLUTION: 
+To design and fabricate  a laser mechanism operated paper cutting and punching machine which is useful to cut various shapes on a sheet of an A4 size paper.Digital control technology has become more and more useful in cutting and engraving machines.This machine is controlled by the Arduino CNC.It eliminates the most time taking process of paper cutting and helps in reducing the manual work.It is accesssible and perfect for utilisation in small scale industries.The model is small,simple to work with and can be effortlessly transported from one work station to another.It can be used in schools,colleges,stationary shops,card stores,paper stores etc.Laser cutting is a thermal process in which a laser beam is focused to cut a sheet of paper into a required shape.
 
 
 ## FUTURE SCOPE:
+
