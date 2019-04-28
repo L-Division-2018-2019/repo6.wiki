@@ -15,9 +15,18 @@ Laser module | Cutting of the paper
 ## Interaction aspect details:
 
  Laser is the chief part of cutting system. It moves according to the co-ordinates inputted. There is interaction between all the sprint.
+
 (x-axis moves the laser module horizontally)
+
 (y-axis moves the laser module vertically) 
 
+
 ## Program:
+
+Spiral
+
+
+![1](https://user-images.githubusercontent.com/46983739/56860583-c5339580-69b5-11e9-8c68-c7994c274a4a.png)
+
 
 ## Built subsystem photo:
