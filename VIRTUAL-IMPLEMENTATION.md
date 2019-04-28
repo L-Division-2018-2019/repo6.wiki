@@ -31,3 +31,15 @@ Flowchart-
 ![b_cut](https://user-images.githubusercontent.com/46932482/54517001-8b1eaf00-4986-11e9-94ec-06a0dbf6fb8d.PNG)
 
 
+
+3D Modelling-
+
+![1](https://user-images.githubusercontent.com/46890852/56864009-12762e00-69db-11e9-9d15-cb7848d7291e.PNG)
+
+
+![2](https://user-images.githubusercontent.com/46890852/56864018-33d71a00-69db-11e9-8c7c-a8cc636ab5d1.PNG)
+
+
+![3](https://user-images.githubusercontent.com/46890852/56864022-47828080-69db-11e9-9cf4-6cdacab31907.PNG)
+
+
