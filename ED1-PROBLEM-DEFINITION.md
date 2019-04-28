@@ -92,11 +92,9 @@ Consider Paper Cutting and Punching Machine example
 
 2. It should **cut** the edges of paper precisely.
 
-3. It should **indicate** the process of completion.
+3. It should **create** various shapes on the same sheet of paper.
 
-4. It should **create** various patterns and shapes on the same sheet of paper.
-
-**Revised problem definition 3:** **"Design a paper cutting machine and punching machine which should be safe to use , affordable and noiseless. The weight of the machine should not exceed 6kgs. The size of the machine should be approximately 15×17×8 inches,so that it can cut at least an A4 size paper. It can cut a paper of 50-100gsm. It should indicate the process of completion and cut various shapes that involve lines and curves."**
+**Revised problem definition 3:** **"Design a paper cutting machine and punching machine which should be safe to use , affordable and noiseless. The weight of the machine should not exceed 6kgs. The size of the machine should be approximately 15×17×8 inches,so that it can cut at least an A4 size paper. It can cut a paper of 50-100gsm. It should cut various shapes that involve lines and curves."**
 
 
 
