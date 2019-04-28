@@ -29,4 +29,4 @@ Spiral
 ![1](https://user-images.githubusercontent.com/46983739/56860583-c5339580-69b5-11e9-8c68-c7994c274a4a.png)
 
 
-## Built subsystem photo:
+## Built subsystem view:
