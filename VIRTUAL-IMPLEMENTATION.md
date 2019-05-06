@@ -16,6 +16,8 @@ Flowchart-
 
 
 
+
+
 # Subsystem 2-
         CUTTING
 
@@ -36,10 +38,16 @@ Flowchart-
 
 ![1](https://user-images.githubusercontent.com/46890852/56864009-12762e00-69db-11e9-9d15-cb7848d7291e.PNG)
 
+                   Laser Module
 
-![2](https://user-images.githubusercontent.com/46890852/56864018-33d71a00-69db-11e9-8c7c-a8cc636ab5d1.PNG)
+
+![2](https://user-images.githubusercontent.com/46890852/56864022-47828080-69db-11e9-9cf4-6cdacab31907.PNG)
+
+                   X-Axis Motor unit
 
 
-![3](https://user-images.githubusercontent.com/46890852/56864022-47828080-69db-11e9-9cf4-6cdacab31907.PNG)
+![3](https://user-images.githubusercontent.com/46890852/56864018-33d71a00-69db-11e9-8c7c-a8cc636ab5d1.PNG)
+
+                   Y-Axis Motor unit
 
 
