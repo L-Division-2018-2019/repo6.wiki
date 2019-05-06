@@ -1,8 +1,8 @@
 ## Building Phase
-This phase includes the assembly of the y-axis.A wooden bar is cut into a dimension of 24 * 2 inch .Nylon foam sheets are mounted on each end of the bar.It acts as a motor mount plate.At the centre of each plate,a hole of diameter same as that of the stepper motor shaft is drilled.Two holes are drilled at the corners to fix the supporting rods.The shaft is supported by an aluminium holder and a screw rod for movement.Motor is mounted on one end and the rods are inserted.
+This phase includes the assembly of the x-axis.A wooden bar is cut into a dimension of 24 * 2 inch .Nylon foam sheets are mounted on each end of the bar.It acts as a motor mount plate.At the centre of each plate,a hole of diameter same as that of the stepper motor shaft is drilled.Two holes are drilled at the corners to fix the supporting rods.The shaft is supported by an aluminium holder and a screw rod for movement.Motor is mounted on one end and the rods are inserted.
 Assembly of sprint 1 is completed. 
 
-## Subsystem Name:**Y-Axis Motor Unit**
+## Subsystem Name:**X-Axis Motor Unit**
 
 ## Fabrication Plan:
 |    Part   | Dimensions |    Fabrication Plan    |
@@ -16,7 +16,7 @@ Assembly of sprint 1 is completed.
 
 
 ## Interaction Aspect Details:
-* Supporting rods are placed at a proper distance to hold the weight of X-axis and to provide proper movement to the entire system.
+* Supporting rods are placed at a proper distance to hold the weight of Y-axis module and to provide proper movement to the entire system.
 * The screw rod or the thread shaft transfers movement to the other part of the system.
 * The aluminium holder acts as a connector between the motor shaft and the screw rod.
 
@@ -28,5 +28,5 @@ Rectangle -
 
 ## Built Sub System View:
 
-
+                 X-Axis Motor unit       
 ![5](https://user-images.githubusercontent.com/46890852/56864152-b3191d80-69dc-11e9-913c-1fa8942c5692.PNG)
