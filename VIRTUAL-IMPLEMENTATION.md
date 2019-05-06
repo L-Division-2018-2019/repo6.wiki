@@ -5,6 +5,7 @@ Circuit diagram-
 
 ![input](https://user-images.githubusercontent.com/46932482/54514125-49d6d100-497f-11e9-99ac-f10435218851.PNG)
 
+                                     Fig. Circuit Diagram
 
 Flowchart-
 
@@ -38,16 +39,16 @@ Flowchart-
 
 ![1](https://user-images.githubusercontent.com/46890852/56864009-12762e00-69db-11e9-9d15-cb7848d7291e.PNG)
 
-                   Laser Module
+                   Fig.Laser Module
 
 
 ![2](https://user-images.githubusercontent.com/46890852/56864022-47828080-69db-11e9-9cf4-6cdacab31907.PNG)
 
-                   X-Axis Motor unit
+                   Fig.X-Axis Motor unit
 
 
 ![3](https://user-images.githubusercontent.com/46890852/56864018-33d71a00-69db-11e9-8c7c-a8cc636ab5d1.PNG)
 
-                   Y-Axis Motor unit
+                   Fig.Y-Axis Motor unit
 
 
