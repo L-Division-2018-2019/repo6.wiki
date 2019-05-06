@@ -1,11 +1,11 @@
 3D Modelling-
                 
-                   Side View
+                  
 ![5](https://user-images.githubusercontent.com/46983739/56861200-560d6f80-69bc-11e9-9853-69b30d6bd82b.PNG)
-
-                 Top View
+                     Side View
+                
 ![2](https://user-images.githubusercontent.com/46983739/56861339-7984ea00-69bd-11e9-8af8-b66bce04ae8e.png)
-
+                    Top View
 
 
 Flowchart-
