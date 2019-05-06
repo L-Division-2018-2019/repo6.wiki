@@ -74,7 +74,7 @@ Based on the information gathered through interaction with the client, initial s
 
 3. The machine should be able to cut at least an A4 size paper.
 
-**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe to use, affordable,  shock-proof and noiseless."Cost of the machine should range between Rs.3000 to Rs.5000 and weight of the machine should be minimum. Size of the machine should be such that it can cut at least an A4 size paper."**
+**Revised Problem definition 2:** **"Design a Paper Cutting and Punching Machine which should be safe to use, affordable,  shock-proof and noiseless. Weight of the machine should be minimum. Size of the machine should be such that it can cut at least an A4 size paper."**
 
 **1.4 Establish functions**
 
